@@ -1,0 +1,1615 @@
+{
+  "model": "mistral-7b",
+  "n_problems": 50,
+  "methods": [
+    "uniform",
+    "recent"
+  ],
+  "retentions": [
+    0.5,
+    0.8
+  ],
+  "results": [
+    {
+      "task_id": "HumanEval/0",
+      "method": "uniform",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/0",
+      "method": "uniform",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/0",
+      "method": "recent",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/0",
+      "method": "recent",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/1",
+      "method": "uniform",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/1",
+      "method": "uniform",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/1",
+      "method": "recent",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/1",
+      "method": "recent",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/2",
+      "method": "uniform",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/2",
+      "method": "uniform",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/2",
+      "method": "recent",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/2",
+      "method": "recent",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/3",
+      "method": "uniform",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/3",
+      "method": "uniform",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/3",
+      "method": "recent",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/3",
+      "method": "recent",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/4",
+      "method": "uniform",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/4",
+      "method": "uniform",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/4",
+      "method": "recent",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/4",
+      "method": "recent",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/5",
+      "method": "uniform",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/5",
+      "method": "uniform",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/5",
+      "method": "recent",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/5",
+      "method": "recent",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/6",
+      "method": "uniform",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/6",
+      "method": "uniform",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/6",
+      "method": "recent",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/6",
+      "method": "recent",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/7",
+      "method": "uniform",
+      "retention": 0.5,
+      "full_passes": true,
+      "comp_passes": true,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/7",
+      "method": "uniform",
+      "retention": 0.8,
+      "full_passes": true,
+      "comp_passes": false,
+      "flip_functional": true
+    },
+    {
+      "task_id": "HumanEval/7",
+      "method": "recent",
+      "retention": 0.5,
+      "full_passes": true,
+      "comp_passes": false,
+      "flip_functional": true
+    },
+    {
+      "task_id": "HumanEval/7",
+      "method": "recent",
+      "retention": 0.8,
+      "full_passes": true,
+      "comp_passes": true,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/8",
+      "method": "uniform",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": true,
+      "flip_functional": true
+    },
+    {
+      "task_id": "HumanEval/8",
+      "method": "uniform",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/8",
+      "method": "recent",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/8",
+      "method": "recent",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/9",
+      "method": "uniform",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/9",
+      "method": "uniform",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/9",
+      "method": "recent",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/9",
+      "method": "recent",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/10",
+      "method": "uniform",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/10",
+      "method": "uniform",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/10",
+      "method": "recent",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/10",
+      "method": "recent",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/11",
+      "method": "uniform",
+      "retention": 0.5,
+      "full_passes": true,
+      "comp_passes": false,
+      "flip_functional": true
+    },
+    {
+      "task_id": "HumanEval/11",
+      "method": "uniform",
+      "retention": 0.8,
+      "full_passes": true,
+      "comp_passes": true,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/11",
+      "method": "recent",
+      "retention": 0.5,
+      "full_passes": true,
+      "comp_passes": false,
+      "flip_functional": true
+    },
+    {
+      "task_id": "HumanEval/11",
+      "method": "recent",
+      "retention": 0.8,
+      "full_passes": true,
+      "comp_passes": true,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/12",
+      "method": "uniform",
+      "retention": 0.5,
+      "full_passes": true,
+      "comp_passes": false,
+      "flip_functional": true
+    },
+    {
+      "task_id": "HumanEval/12",
+      "method": "uniform",
+      "retention": 0.8,
+      "full_passes": true,
+      "comp_passes": false,
+      "flip_functional": true
+    },
+    {
+      "task_id": "HumanEval/12",
+      "method": "recent",
+      "retention": 0.5,
+      "full_passes": true,
+      "comp_passes": true,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/12",
+      "method": "recent",
+      "retention": 0.8,
+      "full_passes": true,
+      "comp_passes": false,
+      "flip_functional": true
+    },
+    {
+      "task_id": "HumanEval/13",
+      "method": "uniform",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/13",
+      "method": "uniform",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/13",
+      "method": "recent",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/13",
+      "method": "recent",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/14",
+      "method": "uniform",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/14",
+      "method": "uniform",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/14",
+      "method": "recent",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/14",
+      "method": "recent",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/15",
+      "method": "uniform",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": true,
+      "flip_functional": true
+    },
+    {
+      "task_id": "HumanEval/15",
+      "method": "uniform",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/15",
+      "method": "recent",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/15",
+      "method": "recent",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/16",
+      "method": "uniform",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/16",
+      "method": "uniform",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/16",
+      "method": "recent",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/16",
+      "method": "recent",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/17",
+      "method": "uniform",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/17",
+      "method": "uniform",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/17",
+      "method": "recent",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/17",
+      "method": "recent",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/18",
+      "method": "uniform",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/18",
+      "method": "uniform",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/18",
+      "method": "recent",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/18",
+      "method": "recent",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/19",
+      "method": "uniform",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/19",
+      "method": "uniform",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/19",
+      "method": "recent",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": true,
+      "flip_functional": true
+    },
+    {
+      "task_id": "HumanEval/19",
+      "method": "recent",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": true,
+      "flip_functional": true
+    },
+    {
+      "task_id": "HumanEval/20",
+      "method": "uniform",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/20",
+      "method": "uniform",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/20",
+      "method": "recent",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/20",
+      "method": "recent",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/21",
+      "method": "uniform",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": true,
+      "flip_functional": true
+    },
+    {
+      "task_id": "HumanEval/21",
+      "method": "uniform",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/21",
+      "method": "recent",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/21",
+      "method": "recent",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/22",
+      "method": "uniform",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": true,
+      "flip_functional": true
+    },
+    {
+      "task_id": "HumanEval/22",
+      "method": "uniform",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/22",
+      "method": "recent",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/22",
+      "method": "recent",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/23",
+      "method": "uniform",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": true,
+      "flip_functional": true
+    },
+    {
+      "task_id": "HumanEval/23",
+      "method": "uniform",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/23",
+      "method": "recent",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/23",
+      "method": "recent",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/24",
+      "method": "uniform",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/24",
+      "method": "uniform",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/24",
+      "method": "recent",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/24",
+      "method": "recent",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/25",
+      "method": "uniform",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/25",
+      "method": "uniform",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": true,
+      "flip_functional": true
+    },
+    {
+      "task_id": "HumanEval/25",
+      "method": "recent",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/25",
+      "method": "recent",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/26",
+      "method": "uniform",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/26",
+      "method": "uniform",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/26",
+      "method": "recent",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/26",
+      "method": "recent",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/27",
+      "method": "uniform",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": true,
+      "flip_functional": true
+    },
+    {
+      "task_id": "HumanEval/27",
+      "method": "uniform",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": true,
+      "flip_functional": true
+    },
+    {
+      "task_id": "HumanEval/27",
+      "method": "recent",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/27",
+      "method": "recent",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/28",
+      "method": "uniform",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/28",
+      "method": "uniform",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/28",
+      "method": "recent",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": true,
+      "flip_functional": true
+    },
+    {
+      "task_id": "HumanEval/28",
+      "method": "recent",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/29",
+      "method": "uniform",
+      "retention": 0.5,
+      "full_passes": true,
+      "comp_passes": true,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/29",
+      "method": "uniform",
+      "retention": 0.8,
+      "full_passes": true,
+      "comp_passes": true,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/29",
+      "method": "recent",
+      "retention": 0.5,
+      "full_passes": true,
+      "comp_passes": true,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/29",
+      "method": "recent",
+      "retention": 0.8,
+      "full_passes": true,
+      "comp_passes": true,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/30",
+      "method": "uniform",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/30",
+      "method": "uniform",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/30",
+      "method": "recent",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/30",
+      "method": "recent",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/31",
+      "method": "uniform",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/31",
+      "method": "uniform",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/31",
+      "method": "recent",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/31",
+      "method": "recent",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/32",
+      "method": "uniform",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/32",
+      "method": "uniform",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/32",
+      "method": "recent",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/32",
+      "method": "recent",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/33",
+      "method": "uniform",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/33",
+      "method": "uniform",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/33",
+      "method": "recent",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/33",
+      "method": "recent",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/34",
+      "method": "uniform",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/34",
+      "method": "uniform",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/34",
+      "method": "recent",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/34",
+      "method": "recent",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/35",
+      "method": "uniform",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/35",
+      "method": "uniform",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/35",
+      "method": "recent",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/35",
+      "method": "recent",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/36",
+      "method": "uniform",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/36",
+      "method": "uniform",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/36",
+      "method": "recent",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/36",
+      "method": "recent",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/37",
+      "method": "uniform",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/37",
+      "method": "uniform",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/37",
+      "method": "recent",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/37",
+      "method": "recent",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/38",
+      "method": "uniform",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/38",
+      "method": "uniform",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/38",
+      "method": "recent",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/38",
+      "method": "recent",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/39",
+      "method": "uniform",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/39",
+      "method": "uniform",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/39",
+      "method": "recent",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/39",
+      "method": "recent",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/40",
+      "method": "uniform",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/40",
+      "method": "uniform",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/40",
+      "method": "recent",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/40",
+      "method": "recent",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/41",
+      "method": "uniform",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/41",
+      "method": "uniform",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/41",
+      "method": "recent",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/41",
+      "method": "recent",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/42",
+      "method": "uniform",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/42",
+      "method": "uniform",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/42",
+      "method": "recent",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/42",
+      "method": "recent",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/43",
+      "method": "uniform",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/43",
+      "method": "uniform",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/43",
+      "method": "recent",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/43",
+      "method": "recent",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/44",
+      "method": "uniform",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": true,
+      "flip_functional": true
+    },
+    {
+      "task_id": "HumanEval/44",
+      "method": "uniform",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/44",
+      "method": "recent",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/44",
+      "method": "recent",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/45",
+      "method": "uniform",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/45",
+      "method": "uniform",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/45",
+      "method": "recent",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/45",
+      "method": "recent",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/46",
+      "method": "uniform",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/46",
+      "method": "uniform",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/46",
+      "method": "recent",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/46",
+      "method": "recent",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/47",
+      "method": "uniform",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/47",
+      "method": "uniform",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/47",
+      "method": "recent",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/47",
+      "method": "recent",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/48",
+      "method": "uniform",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/48",
+      "method": "uniform",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/48",
+      "method": "recent",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/48",
+      "method": "recent",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/49",
+      "method": "uniform",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/49",
+      "method": "uniform",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/49",
+      "method": "recent",
+      "retention": 0.5,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    },
+    {
+      "task_id": "HumanEval/49",
+      "method": "recent",
+      "retention": 0.8,
+      "full_passes": false,
+      "comp_passes": false,
+      "flip_functional": false
+    }
+  ],
+  "timing_s": 1671.292964220047
+}

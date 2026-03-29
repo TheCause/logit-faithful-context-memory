@@ -1,0 +1,158 @@
+{
+  "model": "mistral-7b",
+  "dataset": "synthetic",
+  "methods": [
+    "uniform"
+  ],
+  "retentions": [
+    1.0
+  ],
+  "n_conversations": 10,
+  "T": 32,
+  "summary": {
+    "uniform_r1.0": {
+      "n_conversations": 10,
+      "flip_rate_mean": 0.0,
+      "flip_rate_std": 0.0,
+      "zero_flip_rate": 1.0,
+      "ffp_mean": Infinity,
+      "ffp_median": Infinity,
+      "kl_mean": 8.414249852428668e-09,
+      "kl_max": 8.195638656616211e-08,
+      "eos_flip_total": 0
+    }
+  },
+  "details": [
+    {
+      "conversation_id": "synth_0000",
+      "method": "uniform",
+      "retention": 1.0,
+      "T": 32,
+      "flip_rate": 0.0,
+      "ffp": Infinity,
+      "ffp_normalized": Infinity,
+      "kl_mean": 1.140254823894793e-08,
+      "kl_max": 5.960464477539063e-08,
+      "eos_flip_count": 0,
+      "zero_flip": true
+    },
+    {
+      "conversation_id": "synth_0001",
+      "method": "uniform",
+      "retention": 1.0,
+      "T": 32,
+      "flip_rate": 0.0,
+      "ffp": Infinity,
+      "ffp_normalized": Infinity,
+      "kl_mean": 1.632145019136999e-08,
+      "kl_max": 7.078051567077637e-08,
+      "eos_flip_count": 0,
+      "zero_flip": true
+    },
+    {
+      "conversation_id": "synth_0002",
+      "method": "uniform",
+      "retention": 1.0,
+      "T": 32,
+      "flip_rate": 0.0,
+      "ffp": Infinity,
+      "ffp_normalized": Infinity,
+      "kl_mean": 6.481272407654615e-09,
+      "kl_max": 5.960464477539063e-08,
+      "eos_flip_count": 0,
+      "zero_flip": true
+    },
+    {
+      "conversation_id": "synth_0003",
+      "method": "uniform",
+      "retention": 1.0,
+      "T": 32,
+      "flip_rate": 0.0,
+      "ffp": Infinity,
+      "ffp_normalized": Infinity,
+      "kl_mean": 4.048274604429025e-09,
+      "kl_max": 7.078051567077637e-08,
+      "eos_flip_count": 0,
+      "zero_flip": true
+    },
+    {
+      "conversation_id": "synth_0004",
+      "method": "uniform",
+      "retention": 1.0,
+      "T": 32,
+      "flip_rate": 0.0,
+      "ffp": Infinity,
+      "ffp_normalized": Infinity,
+      "kl_mean": 1.1160580015712185e-08,
+      "kl_max": 6.705522537231445e-08,
+      "eos_flip_count": 0,
+      "zero_flip": true
+    },
+    {
+      "conversation_id": "synth_0005",
+      "method": "uniform",
+      "retention": 1.0,
+      "T": 32,
+      "flip_rate": 0.0,
+      "ffp": Infinity,
+      "ffp_normalized": Infinity,
+      "kl_mean": 3.07971248503236e-09,
+      "kl_max": 5.921720003243536e-08,
+      "eos_flip_count": 0,
+      "zero_flip": true
+    },
+    {
+      "conversation_id": "synth_0006",
+      "method": "uniform",
+      "retention": 1.0,
+      "T": 32,
+      "flip_rate": 0.0,
+      "ffp": Infinity,
+      "ffp_normalized": Infinity,
+      "kl_mean": 9.898542430164525e-09,
+      "kl_max": 5.960464477539063e-08,
+      "eos_flip_count": 0,
+      "zero_flip": true
+    },
+    {
+      "conversation_id": "synth_0007",
+      "method": "uniform",
+      "retention": 1.0,
+      "T": 32,
+      "flip_rate": 0.0,
+      "ffp": Infinity,
+      "ffp_normalized": Infinity,
+      "kl_mean": 5.983565642964095e-09,
+      "kl_max": 8.195638656616211e-08,
+      "eos_flip_count": 0,
+      "zero_flip": true
+    },
+    {
+      "conversation_id": "synth_0008",
+      "method": "uniform",
+      "retention": 1.0,
+      "T": 32,
+      "flip_rate": 0.0,
+      "ffp": Infinity,
+      "ffp_normalized": Infinity,
+      "kl_mean": 7.722441353053e-09,
+      "kl_max": 6.968912202864885e-08,
+      "eos_flip_count": 0,
+      "zero_flip": true
+    },
+    {
+      "conversation_id": "synth_0009",
+      "method": "uniform",
+      "retention": 1.0,
+      "T": 32,
+      "flip_rate": 0.0,
+      "ffp": Infinity,
+      "ffp_normalized": Infinity,
+      "kl_mean": 8.044111154958955e-09,
+      "kl_max": 7.450580596923828e-08,
+      "eos_flip_count": 0,
+      "zero_flip": true
+    }
+  ],
+  "timing_s": 19.098040342330933
+}

@@ -1,0 +1,113 @@
+{
+  "total_flips": 9565,
+  "category_distribution": {
+    "whitespace": 280,
+    "number": 145,
+    "content_word": 6075,
+    "punctuation": 825,
+    "function_word": 2240
+  },
+  "semantic_significance_ratio": 0.6502875065342394,
+  "top_20_pairs": [
+    [
+      "For",
+      "",
+      140
+    ],
+    [
+      "Key",
+      "1",
+      95
+    ],
+    [
+      ",",
+      ":",
+      90
+    ],
+    [
+      "in",
+      "and",
+      80
+    ],
+    [
+      ",",
+      ".",
+      80
+    ],
+    [
+      "ll",
+      "d",
+      75
+    ],
+    [
+      "directions",
+      "areas",
+      70
+    ],
+    [
+      ".",
+      "in",
+      70
+    ],
+    [
+      "challenges",
+      "research",
+      70
+    ],
+    [
+      "also",
+      "be",
+      65
+    ],
+    [
+      "advances",
+      "research",
+      65
+    ],
+    [
+      ":",
+      "and",
+      65
+    ],
+    [
+      ",",
+      "and",
+      60
+    ],
+    [
+      "and",
+      ",",
+      55
+    ],
+    [
+      "research",
+      "solutions",
+      55
+    ],
+    [
+      ".",
+      ",",
+      50
+    ],
+    [
+      "some",
+      "the",
+      50
+    ],
+    [
+      "directions",
+      "and",
+      50
+    ],
+    [
+      "has",
+      "is",
+      50
+    ],
+    [
+      "promising",
+      "specific",
+      50
+    ]
+  ]
+}
