@@ -18,7 +18,7 @@
       "method": "uniform",
       "retention": 0.2,
       "exact_match_rate": 0.0,
-      "bleu": 0.07694796677546319,
+      "bleu": 0.05991767083376082,
       "full_len": 128,
       "comp_len": 128
     },
@@ -26,8 +26,8 @@
       "conversation_id": "synth_0000",
       "method": "uniform",
       "retention": 0.5,
-      "exact_match_rate": 0.015625,
-      "bleu": 0.0843094856012859,
+      "exact_match_rate": 0.0,
+      "bleu": 0.08256826866311946,
       "full_len": 128,
       "comp_len": 128
     },
@@ -35,8 +35,8 @@
       "conversation_id": "synth_0000",
       "method": "uniform",
       "retention": 0.8,
-      "exact_match_rate": 0.0625,
-      "bleu": 0.27429154131828465,
+      "exact_match_rate": 0.015625,
+      "bleu": 0.42087419569429796,
       "full_len": 128,
       "comp_len": 128
     },
@@ -44,8 +44,8 @@
       "conversation_id": "synth_0000",
       "method": "recent",
       "retention": 0.2,
-      "exact_match_rate": 0.0078125,
-      "bleu": 0.3047956636927902,
+      "exact_match_rate": 0.0,
+      "bleu": 0.10531835722086354,
       "full_len": 128,
       "comp_len": 128
     },
@@ -53,8 +53,8 @@
       "conversation_id": "synth_0000",
       "method": "recent",
       "retention": 0.5,
-      "exact_match_rate": 0.03125,
-      "bleu": 0.31920889516075646,
+      "exact_match_rate": 0.0,
+      "bleu": 0.1885567074273474,
       "full_len": 128,
       "comp_len": 128
     },
@@ -63,903 +63,201 @@
       "method": "recent",
       "retention": 0.8,
       "exact_match_rate": 0.0,
-      "bleu": 0.6771375301386674,
+      "bleu": 0.051521152705078475,
       "full_len": 128,
       "comp_len": 128
     },
     {
       "conversation_id": "synth_0001",
-      "method": "uniform",
-      "retention": 0.2,
-      "exact_match_rate": 0.0078125,
-      "bleu": 0.07701859371237894,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0001",
-      "method": "uniform",
-      "retention": 0.5,
-      "exact_match_rate": 0.0,
-      "bleu": 0.1648321368850237,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0001",
-      "method": "uniform",
-      "retention": 0.8,
-      "exact_match_rate": 0.0,
-      "bleu": 0.2065040220501124,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0001",
-      "method": "recent",
-      "retention": 0.2,
-      "exact_match_rate": 0.0625,
-      "bleu": 0.044807051062952755,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0001",
-      "method": "recent",
-      "retention": 0.5,
-      "exact_match_rate": 0.0390625,
-      "bleu": 0.07602715678058092,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0001",
-      "method": "recent",
-      "retention": 0.8,
-      "exact_match_rate": 0.09375,
-      "bleu": 0.19455047234069203,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0002",
-      "method": "uniform",
-      "retention": 0.2,
-      "exact_match_rate": 0.0,
-      "bleu": 0.07400596787113184,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0002",
-      "method": "uniform",
-      "retention": 0.5,
-      "exact_match_rate": 0.0390625,
-      "bleu": 0.09839640881962076,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0002",
-      "method": "uniform",
-      "retention": 0.8,
-      "exact_match_rate": 0.0,
-      "bleu": 0.08018421754351819,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0002",
-      "method": "recent",
-      "retention": 0.2,
-      "exact_match_rate": 0.03125,
-      "bleu": 0.2638702195872848,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0002",
-      "method": "recent",
-      "retention": 0.5,
-      "exact_match_rate": 0.125,
-      "bleu": 0.33064884702221237,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0002",
-      "method": "recent",
-      "retention": 0.8,
-      "exact_match_rate": 0.015625,
-      "bleu": 0.3846217343344766,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0003",
-      "method": "uniform",
-      "retention": 0.2,
-      "exact_match_rate": 0.0,
-      "bleu": 0.04775869970465151,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0003",
-      "method": "uniform",
-      "retention": 0.5,
-      "exact_match_rate": 0.0,
-      "bleu": 0.10355257176797171,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0003",
-      "method": "uniform",
-      "retention": 0.8,
-      "exact_match_rate": 0.0078125,
-      "bleu": 0.16923152245561288,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0003",
-      "method": "recent",
-      "retention": 0.2,
-      "exact_match_rate": 0.015625,
-      "bleu": 0.05754740089596871,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0003",
-      "method": "recent",
-      "retention": 0.5,
-      "exact_match_rate": 0.03125,
-      "bleu": 0.12795897616840496,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0003",
-      "method": "recent",
-      "retention": 0.8,
-      "exact_match_rate": 0.03125,
-      "bleu": 0.2802549685547464,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0004",
-      "method": "uniform",
-      "retention": 0.2,
-      "exact_match_rate": 0.015625,
-      "bleu": 0.09897550514106072,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0004",
-      "method": "uniform",
-      "retention": 0.5,
-      "exact_match_rate": 0.0,
-      "bleu": 0.32074965388322646,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0004",
-      "method": "uniform",
-      "retention": 0.8,
-      "exact_match_rate": 0.0390625,
-      "bleu": 0.3366418519261316,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0004",
-      "method": "recent",
-      "retention": 0.2,
-      "exact_match_rate": 0.015625,
-      "bleu": 0.07630559253312802,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0004",
-      "method": "recent",
-      "retention": 0.5,
-      "exact_match_rate": 0.1328125,
-      "bleu": 0.1917046666732335,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0004",
-      "method": "recent",
-      "retention": 0.8,
-      "exact_match_rate": 0.0078125,
-      "bleu": 0.19305955426419993,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0005",
-      "method": "uniform",
-      "retention": 0.2,
-      "exact_match_rate": 0.0078125,
-      "bleu": 0.0,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0005",
-      "method": "uniform",
-      "retention": 0.5,
-      "exact_match_rate": 0.0,
-      "bleu": 0.05233012172995106,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0005",
-      "method": "uniform",
-      "retention": 0.8,
-      "exact_match_rate": 0.0,
-      "bleu": 0.06627628778179204,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0005",
-      "method": "recent",
-      "retention": 0.2,
-      "exact_match_rate": 0.03125,
-      "bleu": 0.08629148353161857,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0005",
-      "method": "recent",
-      "retention": 0.5,
-      "exact_match_rate": 0.125,
-      "bleu": 0.1522561113688688,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0005",
-      "method": "recent",
-      "retention": 0.8,
-      "exact_match_rate": 0.296875,
-      "bleu": 0.6487646220011021,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0006",
-      "method": "uniform",
-      "retention": 0.2,
-      "exact_match_rate": 0.015625,
-      "bleu": 0.07937661999847195,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0006",
-      "method": "uniform",
-      "retention": 0.5,
-      "exact_match_rate": 0.0,
-      "bleu": 0.07651352651621972,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0006",
-      "method": "uniform",
-      "retention": 0.8,
-      "exact_match_rate": 0.0078125,
-      "bleu": 0.0,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0006",
-      "method": "recent",
-      "retention": 0.2,
-      "exact_match_rate": 0.046875,
-      "bleu": 0.1926265818415456,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0006",
-      "method": "recent",
-      "retention": 0.5,
-      "exact_match_rate": 0.2109375,
-      "bleu": 0.6062871876854016,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0006",
-      "method": "recent",
-      "retention": 0.8,
-      "exact_match_rate": 0.2109375,
-      "bleu": 0.3977049236207496,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0007",
-      "method": "uniform",
-      "retention": 0.2,
-      "exact_match_rate": 0.03125,
-      "bleu": 0.08276186499465613,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0007",
-      "method": "uniform",
-      "retention": 0.5,
-      "exact_match_rate": 0.0,
-      "bleu": 0.09334702963532447,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0007",
-      "method": "uniform",
-      "retention": 0.8,
-      "exact_match_rate": 0.0,
-      "bleu": 0.09583847082510573,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0007",
-      "method": "recent",
-      "retention": 0.2,
-      "exact_match_rate": 0.0546875,
-      "bleu": 0.06832584124675549,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0007",
-      "method": "recent",
-      "retention": 0.5,
-      "exact_match_rate": 0.1171875,
-      "bleu": 0.14052467220288825,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0007",
-      "method": "recent",
-      "retention": 0.8,
-      "exact_match_rate": 0.09375,
-      "bleu": 0.3077918671018527,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0008",
-      "method": "uniform",
-      "retention": 0.2,
-      "exact_match_rate": 0.0,
-      "bleu": 0.0,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0008",
-      "method": "uniform",
-      "retention": 0.5,
-      "exact_match_rate": 0.0078125,
-      "bleu": 0.2777254445300911,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0008",
-      "method": "uniform",
-      "retention": 0.8,
-      "exact_match_rate": 0.0078125,
-      "bleu": 0.48041440384128525,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0008",
-      "method": "recent",
-      "retention": 0.2,
-      "exact_match_rate": 0.015625,
-      "bleu": 0.06959415559371822,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0008",
-      "method": "recent",
-      "retention": 0.5,
-      "exact_match_rate": 0.0390625,
-      "bleu": 0.14136788527026034,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0008",
-      "method": "recent",
-      "retention": 0.8,
-      "exact_match_rate": 0.125,
-      "bleu": 0.41845935793826033,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0009",
-      "method": "uniform",
-      "retention": 0.2,
-      "exact_match_rate": 0.015625,
-      "bleu": 0.07513615685017791,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0009",
-      "method": "uniform",
-      "retention": 0.5,
-      "exact_match_rate": 0.0,
-      "bleu": 0.1568652958154068,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0009",
-      "method": "uniform",
-      "retention": 0.8,
-      "exact_match_rate": 0.03125,
-      "bleu": 0.31759503291840635,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0009",
-      "method": "recent",
-      "retention": 0.2,
-      "exact_match_rate": 0.0078125,
-      "bleu": 0.11305048892487693,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0009",
-      "method": "recent",
-      "retention": 0.5,
-      "exact_match_rate": 0.1328125,
-      "bleu": 0.2512328822337212,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0009",
-      "method": "recent",
-      "retention": 0.8,
-      "exact_match_rate": 0.0,
-      "bleu": 0.19768864918837498,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0010",
-      "method": "uniform",
-      "retention": 0.2,
-      "exact_match_rate": 0.0,
-      "bleu": 0.0,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0010",
-      "method": "uniform",
-      "retention": 0.5,
-      "exact_match_rate": 0.0078125,
-      "bleu": 0.15823823535227274,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0010",
-      "method": "uniform",
-      "retention": 0.8,
-      "exact_match_rate": 0.015625,
-      "bleu": 0.11937881778267287,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0010",
-      "method": "recent",
-      "retention": 0.2,
-      "exact_match_rate": 0.0078125,
-      "bleu": 0.09363381344262817,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0010",
-      "method": "recent",
-      "retention": 0.5,
-      "exact_match_rate": 0.0,
-      "bleu": 0.1575576250189164,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0010",
-      "method": "recent",
-      "retention": 0.8,
-      "exact_match_rate": 0.0,
-      "bleu": 0.33492168192801225,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0011",
-      "method": "uniform",
-      "retention": 0.2,
-      "exact_match_rate": 0.0078125,
-      "bleu": 0.09146626373610169,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0011",
-      "method": "uniform",
-      "retention": 0.5,
-      "exact_match_rate": 0.0078125,
-      "bleu": 0.23822496424329317,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0011",
-      "method": "uniform",
-      "retention": 0.8,
-      "exact_match_rate": 0.0078125,
-      "bleu": 0.3762967103032249,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0011",
-      "method": "recent",
-      "retention": 0.2,
-      "exact_match_rate": 0.015625,
-      "bleu": 0.08790510688458207,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0011",
-      "method": "recent",
-      "retention": 0.5,
-      "exact_match_rate": 0.0703125,
-      "bleu": 0.12830108138983876,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0011",
-      "method": "recent",
-      "retention": 0.8,
-      "exact_match_rate": 0.0703125,
-      "bleu": 0.21838951277542637,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0012",
-      "method": "uniform",
-      "retention": 0.2,
-      "exact_match_rate": 0.015625,
-      "bleu": 0.06943719496537959,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0012",
-      "method": "uniform",
-      "retention": 0.5,
-      "exact_match_rate": 0.0390625,
-      "bleu": 0.10585586558372594,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0012",
-      "method": "uniform",
-      "retention": 0.8,
-      "exact_match_rate": 0.0,
-      "bleu": 0.09063842960253944,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0012",
-      "method": "recent",
-      "retention": 0.2,
-      "exact_match_rate": 0.0234375,
-      "bleu": 0.09353851172786636,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0012",
-      "method": "recent",
-      "retention": 0.5,
-      "exact_match_rate": 0.03125,
-      "bleu": 0.1583554106476721,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0012",
-      "method": "recent",
-      "retention": 0.8,
-      "exact_match_rate": 0.0234375,
-      "bleu": 0.17289818840769838,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0013",
       "method": "uniform",
       "retention": 0.2,
       "exact_match_rate": 0.0234375,
-      "bleu": 0.0824082181715801,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0013",
-      "method": "uniform",
-      "retention": 0.5,
-      "exact_match_rate": 0.0,
-      "bleu": 0.13342602288908328,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0013",
-      "method": "uniform",
-      "retention": 0.8,
-      "exact_match_rate": 0.0,
-      "bleu": 0.08112220412837823,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0013",
-      "method": "recent",
-      "retention": 0.2,
-      "exact_match_rate": 0.0,
-      "bleu": 0.08885557048981793,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0013",
-      "method": "recent",
-      "retention": 0.5,
-      "exact_match_rate": 0.1015625,
-      "bleu": 0.16084360602745762,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0013",
-      "method": "recent",
-      "retention": 0.8,
-      "exact_match_rate": 0.0078125,
-      "bleu": 0.6713354285276195,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0014",
-      "method": "uniform",
-      "retention": 0.2,
-      "exact_match_rate": 0.0078125,
-      "bleu": 0.07937661999847195,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0014",
-      "method": "uniform",
-      "retention": 0.5,
-      "exact_match_rate": 0.015625,
-      "bleu": 0.338467879993974,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0014",
-      "method": "uniform",
-      "retention": 0.8,
-      "exact_match_rate": 0.0,
-      "bleu": 0.14987016022249597,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0014",
-      "method": "recent",
-      "retention": 0.2,
-      "exact_match_rate": 0.0,
-      "bleu": 0.040561102064189135,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0014",
-      "method": "recent",
-      "retention": 0.5,
-      "exact_match_rate": 0.0703125,
-      "bleu": 0.1922929227599641,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0014",
-      "method": "recent",
-      "retention": 0.8,
-      "exact_match_rate": 0.078125,
-      "bleu": 0.29573979738297257,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0015",
-      "method": "uniform",
-      "retention": 0.2,
-      "exact_match_rate": 0.0078125,
       "bleu": 0.0,
       "full_len": 128,
       "comp_len": 128
     },
     {
-      "conversation_id": "synth_0015",
+      "conversation_id": "synth_0001",
       "method": "uniform",
       "retention": 0.5,
-      "exact_match_rate": 0.0,
-      "bleu": 0.10193946923172836,
+      "exact_match_rate": 0.0234375,
+      "bleu": 0.3096983029681738,
       "full_len": 128,
       "comp_len": 128
     },
     {
-      "conversation_id": "synth_0015",
-      "method": "uniform",
-      "retention": 0.8,
-      "exact_match_rate": 0.0,
-      "bleu": 0.10734854615794436,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0015",
-      "method": "recent",
-      "retention": 0.2,
-      "exact_match_rate": 0.0,
-      "bleu": 0.09814948991291102,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0015",
-      "method": "recent",
-      "retention": 0.5,
-      "exact_match_rate": 0.0546875,
-      "bleu": 0.10761905066007467,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0015",
-      "method": "recent",
-      "retention": 0.8,
-      "exact_match_rate": 0.1171875,
-      "bleu": 0.20055048600132006,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0016",
-      "method": "uniform",
-      "retention": 0.2,
-      "exact_match_rate": 0.03125,
-      "bleu": 0.0,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0016",
-      "method": "uniform",
-      "retention": 0.5,
-      "exact_match_rate": 0.015625,
-      "bleu": 0.19491819363462087,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0016",
+      "conversation_id": "synth_0001",
       "method": "uniform",
       "retention": 0.8,
       "exact_match_rate": 0.015625,
-      "bleu": 0.3225400211861999,
+      "bleu": 0.0673883648379524,
       "full_len": 128,
       "comp_len": 128
     },
     {
-      "conversation_id": "synth_0016",
+      "conversation_id": "synth_0001",
       "method": "recent",
       "retention": 0.2,
-      "exact_match_rate": 0.0,
-      "bleu": 0.049165372756953464,
+      "exact_match_rate": 0.015625,
+      "bleu": 0.061235330055208884,
       "full_len": 128,
       "comp_len": 128
     },
     {
-      "conversation_id": "synth_0016",
+      "conversation_id": "synth_0001",
       "method": "recent",
       "retention": 0.5,
-      "exact_match_rate": 0.0625,
-      "bleu": 0.1717437201713718,
+      "exact_match_rate": 0.015625,
+      "bleu": 0.0444444780095467,
       "full_len": 128,
       "comp_len": 128
     },
     {
-      "conversation_id": "synth_0016",
+      "conversation_id": "synth_0001",
       "method": "recent",
       "retention": 0.8,
-      "exact_match_rate": 0.2421875,
-      "bleu": 0.28560331697646757,
+      "exact_match_rate": 0.0,
+      "bleu": 0.07245461963021069,
       "full_len": 128,
       "comp_len": 128
     },
     {
-      "conversation_id": "synth_0017",
+      "conversation_id": "synth_0002",
       "method": "uniform",
+      "retention": 0.2,
+      "exact_match_rate": 0.0,
+      "bleu": 0.06314297502505642,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0002",
+      "method": "uniform",
+      "retention": 0.5,
+      "exact_match_rate": 0.0078125,
+      "bleu": 0.039255664442248456,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0002",
+      "method": "uniform",
+      "retention": 0.8,
+      "exact_match_rate": 0.0078125,
+      "bleu": 0.08805136496961816,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0002",
+      "method": "recent",
       "retention": 0.2,
       "exact_match_rate": 0.0078125,
-      "bleu": 0.07157621948514464,
+      "bleu": 0.09790069326082551,
       "full_len": 128,
       "comp_len": 128
     },
     {
-      "conversation_id": "synth_0017",
+      "conversation_id": "synth_0002",
+      "method": "recent",
+      "retention": 0.5,
+      "exact_match_rate": 0.015625,
+      "bleu": 0.11066473385919377,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0002",
+      "method": "recent",
+      "retention": 0.8,
+      "exact_match_rate": 0.0234375,
+      "bleu": 0.1521697248879308,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0003",
+      "method": "uniform",
+      "retention": 0.2,
+      "exact_match_rate": 0.0,
+      "bleu": 0.060892261487565005,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0003",
       "method": "uniform",
       "retention": 0.5,
       "exact_match_rate": 0.0,
-      "bleu": 0.09146626373610169,
+      "bleu": 0.04968297431933951,
       "full_len": 128,
       "comp_len": 128
     },
     {
-      "conversation_id": "synth_0017",
+      "conversation_id": "synth_0003",
       "method": "uniform",
       "retention": 0.8,
-      "exact_match_rate": 0.0,
-      "bleu": 0.08347601110927175,
+      "exact_match_rate": 0.0078125,
+      "bleu": 0.08112220412837827,
       "full_len": 128,
       "comp_len": 128
     },
     {
-      "conversation_id": "synth_0017",
+      "conversation_id": "synth_0003",
+      "method": "recent",
+      "retention": 0.2,
+      "exact_match_rate": 0.0078125,
+      "bleu": 0.06719609935576615,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0003",
+      "method": "recent",
+      "retention": 0.5,
+      "exact_match_rate": 0.0234375,
+      "bleu": 0.07815992080506151,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0003",
+      "method": "recent",
+      "retention": 0.8,
+      "exact_match_rate": 0.0078125,
+      "bleu": 0.2838455580044293,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0004",
+      "method": "uniform",
+      "retention": 0.2,
+      "exact_match_rate": 0.0,
+      "bleu": 0.04372656881725546,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0004",
+      "method": "uniform",
+      "retention": 0.5,
+      "exact_match_rate": 0.0,
+      "bleu": 0.25468924311511076,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0004",
+      "method": "uniform",
+      "retention": 0.8,
+      "exact_match_rate": 0.0078125,
+      "bleu": 0.22631987754545962,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0004",
       "method": "recent",
       "retention": 0.2,
       "exact_match_rate": 0.0,
@@ -968,1069 +266,151 @@
       "comp_len": 128
     },
     {
-      "conversation_id": "synth_0017",
+      "conversation_id": "synth_0004",
       "method": "recent",
+      "retention": 0.5,
+      "exact_match_rate": 0.0390625,
+      "bleu": 0.09299936240537567,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0004",
+      "method": "recent",
+      "retention": 0.8,
+      "exact_match_rate": 0.0234375,
+      "bleu": 0.09258875916701946,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0005",
+      "method": "uniform",
+      "retention": 0.2,
+      "exact_match_rate": 0.015625,
+      "bleu": 0.04372656881725546,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0005",
+      "method": "uniform",
       "retention": 0.5,
       "exact_match_rate": 0.0078125,
-      "bleu": 0.24288229831876365,
+      "bleu": 0.05444676330205777,
       "full_len": 128,
       "comp_len": 128
     },
     {
-      "conversation_id": "synth_0017",
+      "conversation_id": "synth_0005",
+      "method": "uniform",
+      "retention": 0.8,
+      "exact_match_rate": 0.015625,
+      "bleu": 0.0564072837513005,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0005",
+      "method": "recent",
+      "retention": 0.2,
+      "exact_match_rate": 0.0078125,
+      "bleu": 0.03499526156514077,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0005",
+      "method": "recent",
+      "retention": 0.5,
+      "exact_match_rate": 0.0234375,
+      "bleu": 0.3575824896585184,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0005",
       "method": "recent",
       "retention": 0.8,
       "exact_match_rate": 0.0078125,
-      "bleu": 0.190059270094989,
+      "bleu": 0.1265488699901843,
       "full_len": 128,
       "comp_len": 128
     },
     {
-      "conversation_id": "synth_0018",
+      "conversation_id": "synth_0006",
       "method": "uniform",
       "retention": 0.2,
       "exact_match_rate": 0.0,
-      "bleu": 0.08805422549834764,
+      "bleu": 0.06227182878841899,
       "full_len": 128,
       "comp_len": 128
     },
     {
-      "conversation_id": "synth_0018",
-      "method": "uniform",
-      "retention": 0.5,
-      "exact_match_rate": 0.140625,
-      "bleu": 0.3281234660404209,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0018",
-      "method": "uniform",
-      "retention": 0.8,
-      "exact_match_rate": 0.0,
-      "bleu": 0.40924915183636695,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0018",
-      "method": "recent",
-      "retention": 0.2,
-      "exact_match_rate": 0.0,
-      "bleu": 0.09701462300639208,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0018",
-      "method": "recent",
-      "retention": 0.5,
-      "exact_match_rate": 0.1015625,
-      "bleu": 0.14894264914859962,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0018",
-      "method": "recent",
-      "retention": 0.8,
-      "exact_match_rate": 0.125,
-      "bleu": 0.20302464139185283,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0019",
-      "method": "uniform",
-      "retention": 0.2,
-      "exact_match_rate": 0.015625,
-      "bleu": 0.0,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0019",
+      "conversation_id": "synth_0006",
       "method": "uniform",
       "retention": 0.5,
       "exact_match_rate": 0.015625,
-      "bleu": 0.12247066011041778,
+      "bleu": 0.041616614044646665,
       "full_len": 128,
       "comp_len": 128
     },
     {
-      "conversation_id": "synth_0019",
+      "conversation_id": "synth_0006",
       "method": "uniform",
       "retention": 0.8,
-      "exact_match_rate": 0.015625,
-      "bleu": 0.1914302140487918,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0019",
-      "method": "recent",
-      "retention": 0.2,
       "exact_match_rate": 0.046875,
-      "bleu": 0.09030085044367454,
+      "bleu": 0.051521152705078475,
       "full_len": 128,
       "comp_len": 128
     },
     {
-      "conversation_id": "synth_0019",
-      "method": "recent",
-      "retention": 0.5,
-      "exact_match_rate": 0.03125,
-      "bleu": 0.0966532959735242,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0019",
-      "method": "recent",
-      "retention": 0.8,
-      "exact_match_rate": 0.125,
-      "bleu": 0.21271220362326052,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0020",
-      "method": "uniform",
-      "retention": 0.2,
-      "exact_match_rate": 0.0,
-      "bleu": 0.07694796677546319,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0020",
-      "method": "uniform",
-      "retention": 0.5,
-      "exact_match_rate": 0.015625,
-      "bleu": 0.0843094856012859,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0020",
-      "method": "uniform",
-      "retention": 0.8,
-      "exact_match_rate": 0.0625,
-      "bleu": 0.27429154131828465,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0020",
+      "conversation_id": "synth_0006",
       "method": "recent",
       "retention": 0.2,
       "exact_match_rate": 0.0078125,
-      "bleu": 0.3047956636927902,
+      "bleu": 0.07820283046756146,
       "full_len": 128,
       "comp_len": 128
     },
     {
-      "conversation_id": "synth_0020",
+      "conversation_id": "synth_0006",
       "method": "recent",
       "retention": 0.5,
-      "exact_match_rate": 0.03125,
-      "bleu": 0.31920889516075646,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0020",
-      "method": "recent",
-      "retention": 0.8,
-      "exact_match_rate": 0.0,
-      "bleu": 0.6771375301386674,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0021",
-      "method": "uniform",
-      "retention": 0.2,
-      "exact_match_rate": 0.0078125,
-      "bleu": 0.07701859371237894,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0021",
-      "method": "uniform",
-      "retention": 0.5,
-      "exact_match_rate": 0.0,
-      "bleu": 0.1648321368850237,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0021",
-      "method": "uniform",
-      "retention": 0.8,
-      "exact_match_rate": 0.0,
-      "bleu": 0.2065040220501124,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0021",
-      "method": "recent",
-      "retention": 0.2,
-      "exact_match_rate": 0.0625,
-      "bleu": 0.044807051062952755,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0021",
-      "method": "recent",
-      "retention": 0.5,
-      "exact_match_rate": 0.0390625,
-      "bleu": 0.07602715678058092,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0021",
-      "method": "recent",
-      "retention": 0.8,
-      "exact_match_rate": 0.09375,
-      "bleu": 0.19455047234069203,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0022",
-      "method": "uniform",
-      "retention": 0.2,
-      "exact_match_rate": 0.0,
-      "bleu": 0.07400596787113184,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0022",
-      "method": "uniform",
-      "retention": 0.5,
-      "exact_match_rate": 0.0390625,
-      "bleu": 0.09839640881962076,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0022",
-      "method": "uniform",
-      "retention": 0.8,
-      "exact_match_rate": 0.0,
-      "bleu": 0.08018421754351819,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0022",
-      "method": "recent",
-      "retention": 0.2,
-      "exact_match_rate": 0.03125,
-      "bleu": 0.2638702195872848,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0022",
-      "method": "recent",
-      "retention": 0.5,
-      "exact_match_rate": 0.125,
-      "bleu": 0.33064884702221237,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0022",
-      "method": "recent",
-      "retention": 0.8,
-      "exact_match_rate": 0.015625,
-      "bleu": 0.3846217343344766,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0023",
-      "method": "uniform",
-      "retention": 0.2,
-      "exact_match_rate": 0.0,
-      "bleu": 0.04775869970465151,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0023",
-      "method": "uniform",
-      "retention": 0.5,
-      "exact_match_rate": 0.0,
-      "bleu": 0.10355257176797171,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0023",
-      "method": "uniform",
-      "retention": 0.8,
-      "exact_match_rate": 0.0078125,
-      "bleu": 0.16923152245561288,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0023",
-      "method": "recent",
-      "retention": 0.2,
-      "exact_match_rate": 0.015625,
-      "bleu": 0.05754740089596871,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0023",
-      "method": "recent",
-      "retention": 0.5,
-      "exact_match_rate": 0.03125,
-      "bleu": 0.12795897616840496,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0023",
-      "method": "recent",
-      "retention": 0.8,
-      "exact_match_rate": 0.03125,
-      "bleu": 0.2802549685547464,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0024",
-      "method": "uniform",
-      "retention": 0.2,
-      "exact_match_rate": 0.015625,
-      "bleu": 0.09897550514106072,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0024",
-      "method": "uniform",
-      "retention": 0.5,
-      "exact_match_rate": 0.0,
-      "bleu": 0.32074965388322646,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0024",
-      "method": "uniform",
-      "retention": 0.8,
-      "exact_match_rate": 0.0390625,
-      "bleu": 0.3366418519261316,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0024",
-      "method": "recent",
-      "retention": 0.2,
-      "exact_match_rate": 0.015625,
-      "bleu": 0.07630559253312802,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0024",
-      "method": "recent",
-      "retention": 0.5,
-      "exact_match_rate": 0.1328125,
-      "bleu": 0.1917046666732335,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0024",
-      "method": "recent",
-      "retention": 0.8,
-      "exact_match_rate": 0.0078125,
-      "bleu": 0.19305955426419993,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0025",
-      "method": "uniform",
-      "retention": 0.2,
-      "exact_match_rate": 0.0078125,
-      "bleu": 0.0,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0025",
-      "method": "uniform",
-      "retention": 0.5,
-      "exact_match_rate": 0.0,
-      "bleu": 0.05233012172995106,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0025",
-      "method": "uniform",
-      "retention": 0.8,
-      "exact_match_rate": 0.0,
-      "bleu": 0.06627628778179204,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0025",
-      "method": "recent",
-      "retention": 0.2,
-      "exact_match_rate": 0.03125,
-      "bleu": 0.08629148353161857,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0025",
-      "method": "recent",
-      "retention": 0.5,
-      "exact_match_rate": 0.125,
-      "bleu": 0.1522561113688688,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0025",
-      "method": "recent",
-      "retention": 0.8,
-      "exact_match_rate": 0.296875,
-      "bleu": 0.6487646220011021,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0026",
-      "method": "uniform",
-      "retention": 0.2,
-      "exact_match_rate": 0.015625,
-      "bleu": 0.07937661999847195,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0026",
-      "method": "uniform",
-      "retention": 0.5,
-      "exact_match_rate": 0.0,
-      "bleu": 0.07651352651621972,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0026",
-      "method": "uniform",
-      "retention": 0.8,
-      "exact_match_rate": 0.0078125,
-      "bleu": 0.0,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0026",
-      "method": "recent",
-      "retention": 0.2,
-      "exact_match_rate": 0.046875,
-      "bleu": 0.1926265818415456,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0026",
-      "method": "recent",
-      "retention": 0.5,
-      "exact_match_rate": 0.2109375,
-      "bleu": 0.6062871876854016,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0026",
-      "method": "recent",
-      "retention": 0.8,
-      "exact_match_rate": 0.2109375,
-      "bleu": 0.3977049236207496,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0027",
-      "method": "uniform",
-      "retention": 0.2,
-      "exact_match_rate": 0.03125,
-      "bleu": 0.08276186499465613,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0027",
-      "method": "uniform",
-      "retention": 0.5,
-      "exact_match_rate": 0.0,
-      "bleu": 0.09334702963532447,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0027",
-      "method": "uniform",
-      "retention": 0.8,
-      "exact_match_rate": 0.0,
-      "bleu": 0.09583847082510573,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0027",
-      "method": "recent",
-      "retention": 0.2,
-      "exact_match_rate": 0.0546875,
-      "bleu": 0.06832584124675549,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0027",
-      "method": "recent",
-      "retention": 0.5,
-      "exact_match_rate": 0.1171875,
-      "bleu": 0.14052467220288825,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0027",
-      "method": "recent",
-      "retention": 0.8,
-      "exact_match_rate": 0.09375,
-      "bleu": 0.3077918671018527,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0028",
-      "method": "uniform",
-      "retention": 0.2,
-      "exact_match_rate": 0.0,
-      "bleu": 0.0,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0028",
-      "method": "uniform",
-      "retention": 0.5,
-      "exact_match_rate": 0.0078125,
-      "bleu": 0.2777254445300911,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0028",
-      "method": "uniform",
-      "retention": 0.8,
-      "exact_match_rate": 0.0078125,
-      "bleu": 0.48041440384128525,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0028",
-      "method": "recent",
-      "retention": 0.2,
-      "exact_match_rate": 0.015625,
-      "bleu": 0.06959415559371822,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0028",
-      "method": "recent",
-      "retention": 0.5,
-      "exact_match_rate": 0.0390625,
-      "bleu": 0.14136788527026034,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0028",
-      "method": "recent",
-      "retention": 0.8,
-      "exact_match_rate": 0.125,
-      "bleu": 0.41845935793826033,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0029",
-      "method": "uniform",
-      "retention": 0.2,
-      "exact_match_rate": 0.015625,
-      "bleu": 0.07513615685017791,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0029",
-      "method": "uniform",
-      "retention": 0.5,
-      "exact_match_rate": 0.0,
-      "bleu": 0.1568652958154068,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0029",
-      "method": "uniform",
-      "retention": 0.8,
-      "exact_match_rate": 0.03125,
-      "bleu": 0.31759503291840635,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0029",
-      "method": "recent",
-      "retention": 0.2,
-      "exact_match_rate": 0.0078125,
-      "bleu": 0.11305048892487693,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0029",
-      "method": "recent",
-      "retention": 0.5,
-      "exact_match_rate": 0.1328125,
-      "bleu": 0.2512328822337212,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0029",
-      "method": "recent",
-      "retention": 0.8,
-      "exact_match_rate": 0.0,
-      "bleu": 0.19768864918837498,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0030",
-      "method": "uniform",
-      "retention": 0.2,
-      "exact_match_rate": 0.0,
-      "bleu": 0.0,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0030",
-      "method": "uniform",
-      "retention": 0.5,
-      "exact_match_rate": 0.0078125,
-      "bleu": 0.15823823535227274,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0030",
-      "method": "uniform",
-      "retention": 0.8,
-      "exact_match_rate": 0.015625,
-      "bleu": 0.11937881778267287,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0030",
-      "method": "recent",
-      "retention": 0.2,
-      "exact_match_rate": 0.0078125,
-      "bleu": 0.09363381344262817,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0030",
-      "method": "recent",
-      "retention": 0.5,
-      "exact_match_rate": 0.0,
-      "bleu": 0.1575576250189164,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0030",
-      "method": "recent",
-      "retention": 0.8,
-      "exact_match_rate": 0.0,
-      "bleu": 0.33492168192801225,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0031",
-      "method": "uniform",
-      "retention": 0.2,
-      "exact_match_rate": 0.0078125,
-      "bleu": 0.09146626373610169,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0031",
-      "method": "uniform",
-      "retention": 0.5,
-      "exact_match_rate": 0.0078125,
-      "bleu": 0.23822496424329317,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0031",
-      "method": "uniform",
-      "retention": 0.8,
-      "exact_match_rate": 0.0078125,
-      "bleu": 0.3762967103032249,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0031",
-      "method": "recent",
-      "retention": 0.2,
-      "exact_match_rate": 0.015625,
-      "bleu": 0.08790510688458207,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0031",
-      "method": "recent",
-      "retention": 0.5,
-      "exact_match_rate": 0.0703125,
-      "bleu": 0.12830108138983876,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0031",
-      "method": "recent",
-      "retention": 0.8,
-      "exact_match_rate": 0.0703125,
-      "bleu": 0.21838951277542637,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0032",
-      "method": "uniform",
-      "retention": 0.2,
-      "exact_match_rate": 0.015625,
-      "bleu": 0.06943719496537959,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0032",
-      "method": "uniform",
-      "retention": 0.5,
-      "exact_match_rate": 0.0390625,
-      "bleu": 0.10585586558372594,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0032",
-      "method": "uniform",
-      "retention": 0.8,
-      "exact_match_rate": 0.0,
-      "bleu": 0.09063842960253944,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0032",
-      "method": "recent",
-      "retention": 0.2,
       "exact_match_rate": 0.0234375,
-      "bleu": 0.09353851172786636,
+      "bleu": 0.22605788226448395,
       "full_len": 128,
       "comp_len": 128
     },
     {
-      "conversation_id": "synth_0032",
-      "method": "recent",
-      "retention": 0.5,
-      "exact_match_rate": 0.03125,
-      "bleu": 0.1583554106476721,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0032",
+      "conversation_id": "synth_0006",
       "method": "recent",
       "retention": 0.8,
-      "exact_match_rate": 0.0234375,
-      "bleu": 0.17289818840769838,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0033",
-      "method": "uniform",
-      "retention": 0.2,
-      "exact_match_rate": 0.0234375,
-      "bleu": 0.0824082181715801,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0033",
-      "method": "uniform",
-      "retention": 0.5,
-      "exact_match_rate": 0.0,
-      "bleu": 0.13342602288908328,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0033",
-      "method": "uniform",
-      "retention": 0.8,
-      "exact_match_rate": 0.0,
-      "bleu": 0.08112220412837823,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0033",
-      "method": "recent",
-      "retention": 0.2,
-      "exact_match_rate": 0.0,
-      "bleu": 0.08885557048981793,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0033",
-      "method": "recent",
-      "retention": 0.5,
-      "exact_match_rate": 0.1015625,
-      "bleu": 0.16084360602745762,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0033",
-      "method": "recent",
-      "retention": 0.8,
-      "exact_match_rate": 0.0078125,
-      "bleu": 0.6713354285276195,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0034",
-      "method": "uniform",
-      "retention": 0.2,
-      "exact_match_rate": 0.0078125,
-      "bleu": 0.07937661999847195,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0034",
-      "method": "uniform",
-      "retention": 0.5,
       "exact_match_rate": 0.015625,
-      "bleu": 0.338467879993974,
+      "bleu": 0.1316700678350984,
       "full_len": 128,
       "comp_len": 128
     },
     {
-      "conversation_id": "synth_0034",
-      "method": "uniform",
-      "retention": 0.8,
-      "exact_match_rate": 0.0,
-      "bleu": 0.14987016022249597,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0034",
-      "method": "recent",
-      "retention": 0.2,
-      "exact_match_rate": 0.0,
-      "bleu": 0.040561102064189135,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0034",
-      "method": "recent",
-      "retention": 0.5,
-      "exact_match_rate": 0.0703125,
-      "bleu": 0.1922929227599641,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0034",
-      "method": "recent",
-      "retention": 0.8,
-      "exact_match_rate": 0.078125,
-      "bleu": 0.29573979738297257,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0035",
-      "method": "uniform",
-      "retention": 0.2,
-      "exact_match_rate": 0.0078125,
-      "bleu": 0.0,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0035",
-      "method": "uniform",
-      "retention": 0.5,
-      "exact_match_rate": 0.0,
-      "bleu": 0.10193946923172836,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0035",
-      "method": "uniform",
-      "retention": 0.8,
-      "exact_match_rate": 0.0,
-      "bleu": 0.10734854615794436,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0035",
-      "method": "recent",
-      "retention": 0.2,
-      "exact_match_rate": 0.0,
-      "bleu": 0.09814948991291102,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0035",
-      "method": "recent",
-      "retention": 0.5,
-      "exact_match_rate": 0.0546875,
-      "bleu": 0.10761905066007467,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0035",
-      "method": "recent",
-      "retention": 0.8,
-      "exact_match_rate": 0.1171875,
-      "bleu": 0.20055048600132006,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0036",
+      "conversation_id": "synth_0007",
       "method": "uniform",
       "retention": 0.2,
       "exact_match_rate": 0.03125,
-      "bleu": 0.0,
+      "bleu": 0.060805581892074724,
       "full_len": 128,
       "comp_len": 128
     },
     {
-      "conversation_id": "synth_0036",
+      "conversation_id": "synth_0007",
       "method": "uniform",
       "retention": 0.5,
       "exact_match_rate": 0.015625,
-      "bleu": 0.19491819363462087,
+      "bleu": 0.039320070999136515,
       "full_len": 128,
       "comp_len": 128
     },
     {
-      "conversation_id": "synth_0036",
-      "method": "uniform",
-      "retention": 0.8,
-      "exact_match_rate": 0.015625,
-      "bleu": 0.3225400211861999,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0036",
-      "method": "recent",
-      "retention": 0.2,
-      "exact_match_rate": 0.0,
-      "bleu": 0.049165372756953464,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0036",
-      "method": "recent",
-      "retention": 0.5,
-      "exact_match_rate": 0.0625,
-      "bleu": 0.1717437201713718,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0036",
-      "method": "recent",
-      "retention": 0.8,
-      "exact_match_rate": 0.2421875,
-      "bleu": 0.28560331697646757,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0037",
-      "method": "uniform",
-      "retention": 0.2,
-      "exact_match_rate": 0.0078125,
-      "bleu": 0.07157621948514464,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0037",
-      "method": "uniform",
-      "retention": 0.5,
-      "exact_match_rate": 0.0,
-      "bleu": 0.09146626373610169,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0037",
+      "conversation_id": "synth_0007",
       "method": "uniform",
       "retention": 0.8,
       "exact_match_rate": 0.0,
@@ -2039,7 +419,925 @@
       "comp_len": 128
     },
     {
-      "conversation_id": "synth_0037",
+      "conversation_id": "synth_0007",
+      "method": "recent",
+      "retention": 0.2,
+      "exact_match_rate": 0.0078125,
+      "bleu": 0.06660917764903398,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0007",
+      "method": "recent",
+      "retention": 0.5,
+      "exact_match_rate": 0.0,
+      "bleu": 0.18116660779525756,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0007",
+      "method": "recent",
+      "retention": 0.8,
+      "exact_match_rate": 0.0,
+      "bleu": 0.070780172726469,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0008",
+      "method": "uniform",
+      "retention": 0.2,
+      "exact_match_rate": 0.015625,
+      "bleu": 0.06182218328741597,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0008",
+      "method": "uniform",
+      "retention": 0.5,
+      "exact_match_rate": 0.015625,
+      "bleu": 0.17532521545605925,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0008",
+      "method": "uniform",
+      "retention": 0.8,
+      "exact_match_rate": 0.0,
+      "bleu": 0.32701079247386156,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0008",
+      "method": "recent",
+      "retention": 0.2,
+      "exact_match_rate": 0.015625,
+      "bleu": 0.03610345395176679,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0008",
+      "method": "recent",
+      "retention": 0.5,
+      "exact_match_rate": 0.0625,
+      "bleu": 0.1652881084241247,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0008",
+      "method": "recent",
+      "retention": 0.8,
+      "exact_match_rate": 0.0,
+      "bleu": 0.3454546365558632,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0009",
+      "method": "uniform",
+      "retention": 0.2,
+      "exact_match_rate": 0.0234375,
+      "bleu": 0.061362506918910265,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0009",
+      "method": "uniform",
+      "retention": 0.5,
+      "exact_match_rate": 0.0,
+      "bleu": 0.05163501230041284,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0009",
+      "method": "uniform",
+      "retention": 0.8,
+      "exact_match_rate": 0.0078125,
+      "bleu": 0.09833074551390698,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0009",
+      "method": "recent",
+      "retention": 0.2,
+      "exact_match_rate": 0.0,
+      "bleu": 0.06458599652946248,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0009",
+      "method": "recent",
+      "retention": 0.5,
+      "exact_match_rate": 0.0,
+      "bleu": 0.2840295321113084,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0009",
+      "method": "recent",
+      "retention": 0.8,
+      "exact_match_rate": 0.0,
+      "bleu": 0.15699036518985324,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0010",
+      "method": "uniform",
+      "retention": 0.2,
+      "exact_match_rate": 0.0078125,
+      "bleu": 0.07579052477076975,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0010",
+      "method": "uniform",
+      "retention": 0.5,
+      "exact_match_rate": 0.015625,
+      "bleu": 0.10101251464744151,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0010",
+      "method": "uniform",
+      "retention": 0.8,
+      "exact_match_rate": 0.0,
+      "bleu": 0.13380913854849688,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0010",
+      "method": "recent",
+      "retention": 0.2,
+      "exact_match_rate": 0.0078125,
+      "bleu": 0.16873616272786673,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0010",
+      "method": "recent",
+      "retention": 0.5,
+      "exact_match_rate": 0.015625,
+      "bleu": 0.20371651441109154,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0010",
+      "method": "recent",
+      "retention": 0.8,
+      "exact_match_rate": 0.0,
+      "bleu": 0.1276784242150956,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0011",
+      "method": "uniform",
+      "retention": 0.2,
+      "exact_match_rate": 0.0234375,
+      "bleu": 0.0667080779624266,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0011",
+      "method": "uniform",
+      "retention": 0.5,
+      "exact_match_rate": 0.046875,
+      "bleu": 0.06413550959324382,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0011",
+      "method": "uniform",
+      "retention": 0.8,
+      "exact_match_rate": 0.0078125,
+      "bleu": 0.25838135416484115,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0011",
+      "method": "recent",
+      "retention": 0.2,
+      "exact_match_rate": 0.0,
+      "bleu": 0.09419960240978269,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0011",
+      "method": "recent",
+      "retention": 0.5,
+      "exact_match_rate": 0.015625,
+      "bleu": 0.09195237259978839,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0011",
+      "method": "recent",
+      "retention": 0.8,
+      "exact_match_rate": 0.0078125,
+      "bleu": 0.0697155059334902,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0012",
+      "method": "uniform",
+      "retention": 0.2,
+      "exact_match_rate": 0.015625,
+      "bleu": 0.04240665548563763,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0012",
+      "method": "uniform",
+      "retention": 0.5,
+      "exact_match_rate": 0.0078125,
+      "bleu": 0.05827140989462473,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0012",
+      "method": "uniform",
+      "retention": 0.8,
+      "exact_match_rate": 0.015625,
+      "bleu": 0.1926197507483263,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0012",
+      "method": "recent",
+      "retention": 0.2,
+      "exact_match_rate": 0.0,
+      "bleu": 0.04903338398844082,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0012",
+      "method": "recent",
+      "retention": 0.5,
+      "exact_match_rate": 0.0078125,
+      "bleu": 0.07524640829394075,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0012",
+      "method": "recent",
+      "retention": 0.8,
+      "exact_match_rate": 0.0,
+      "bleu": 0.07921210798471143,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0013",
+      "method": "uniform",
+      "retention": 0.2,
+      "exact_match_rate": 0.0,
+      "bleu": 0.059458497759172134,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0013",
+      "method": "uniform",
+      "retention": 0.5,
+      "exact_match_rate": 0.015625,
+      "bleu": 0.07694796677546319,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0013",
+      "method": "uniform",
+      "retention": 0.8,
+      "exact_match_rate": 0.0234375,
+      "bleu": 0.052734245342116084,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0013",
+      "method": "recent",
+      "retention": 0.2,
+      "exact_match_rate": 0.0,
+      "bleu": 0.04709980120489134,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0013",
+      "method": "recent",
+      "retention": 0.5,
+      "exact_match_rate": 0.0078125,
+      "bleu": 0.17288911960740805,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0013",
+      "method": "recent",
+      "retention": 0.8,
+      "exact_match_rate": 0.0,
+      "bleu": 0.08525163725198505,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0014",
+      "method": "uniform",
+      "retention": 0.2,
+      "exact_match_rate": 0.0234375,
+      "bleu": 0.06580164444261788,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0014",
+      "method": "uniform",
+      "retention": 0.5,
+      "exact_match_rate": 0.0,
+      "bleu": 0.19885792552014117,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0014",
+      "method": "uniform",
+      "retention": 0.8,
+      "exact_match_rate": 0.0,
+      "bleu": 0.606660031752889,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0014",
+      "method": "recent",
+      "retention": 0.2,
+      "exact_match_rate": 0.0,
+      "bleu": 0.04471996211668263,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0014",
+      "method": "recent",
+      "retention": 0.5,
+      "exact_match_rate": 0.015625,
+      "bleu": 0.051204084401585206,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0014",
+      "method": "recent",
+      "retention": 0.8,
+      "exact_match_rate": 0.015625,
+      "bleu": 0.19982753294710195,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0015",
+      "method": "uniform",
+      "retention": 0.2,
+      "exact_match_rate": 0.015625,
+      "bleu": 0.07864014199827307,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0015",
+      "method": "uniform",
+      "retention": 0.5,
+      "exact_match_rate": 0.015625,
+      "bleu": 0.35903586187743464,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0015",
+      "method": "uniform",
+      "retention": 0.8,
+      "exact_match_rate": 0.0,
+      "bleu": 0.7365595361790734,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0015",
+      "method": "recent",
+      "retention": 0.2,
+      "exact_match_rate": 0.015625,
+      "bleu": 0.07053103062557636,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0015",
+      "method": "recent",
+      "retention": 0.5,
+      "exact_match_rate": 0.0,
+      "bleu": 0.0490995114265923,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0015",
+      "method": "recent",
+      "retention": 0.8,
+      "exact_match_rate": 0.0,
+      "bleu": 0.07154424439586864,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0016",
+      "method": "uniform",
+      "retention": 0.2,
+      "exact_match_rate": 0.015625,
+      "bleu": 0.04293448431561416,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0016",
+      "method": "uniform",
+      "retention": 0.5,
+      "exact_match_rate": 0.0,
+      "bleu": 0.04315485674292402,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0016",
+      "method": "uniform",
+      "retention": 0.8,
+      "exact_match_rate": 0.0078125,
+      "bleu": 0.3865952039761831,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0016",
+      "method": "recent",
+      "retention": 0.2,
+      "exact_match_rate": 0.015625,
+      "bleu": 0.044936739976401,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0016",
+      "method": "recent",
+      "retention": 0.5,
+      "exact_match_rate": 0.0234375,
+      "bleu": 0.17929329531184213,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0016",
+      "method": "recent",
+      "retention": 0.8,
+      "exact_match_rate": 0.0234375,
+      "bleu": 0.176500443806155,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0017",
+      "method": "uniform",
+      "retention": 0.2,
+      "exact_match_rate": 0.0078125,
+      "bleu": 0.05578781576698645,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0017",
+      "method": "uniform",
+      "retention": 0.5,
+      "exact_match_rate": 0.0,
+      "bleu": 0.04869866555929684,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0017",
+      "method": "uniform",
+      "retention": 0.8,
+      "exact_match_rate": 0.0078125,
+      "bleu": 0.10009828021688276,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0017",
+      "method": "recent",
+      "retention": 0.2,
+      "exact_match_rate": 0.0078125,
+      "bleu": 0.07386826826967888,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0017",
+      "method": "recent",
+      "retention": 0.5,
+      "exact_match_rate": 0.0,
+      "bleu": 0.17468852814141736,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0017",
+      "method": "recent",
+      "retention": 0.8,
+      "exact_match_rate": 0.03125,
+      "bleu": 0.09202262275832937,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0018",
+      "method": "uniform",
+      "retention": 0.2,
+      "exact_match_rate": 0.0390625,
+      "bleu": 0.06496323574454045,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0018",
+      "method": "uniform",
+      "retention": 0.5,
+      "exact_match_rate": 0.03125,
+      "bleu": 0.30032209681981026,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0018",
+      "method": "uniform",
+      "retention": 0.8,
+      "exact_match_rate": 0.015625,
+      "bleu": 0.3502693300003283,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0018",
+      "method": "recent",
+      "retention": 0.2,
+      "exact_match_rate": 0.0078125,
+      "bleu": 0.0791767217315289,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0018",
+      "method": "recent",
+      "retention": 0.5,
+      "exact_match_rate": 0.0234375,
+      "bleu": 0.08616354917906241,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0018",
+      "method": "recent",
+      "retention": 0.8,
+      "exact_match_rate": 0.015625,
+      "bleu": 0.07276072961248,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0019",
+      "method": "uniform",
+      "retention": 0.2,
+      "exact_match_rate": 0.0078125,
+      "bleu": 0.07263874975423446,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0019",
+      "method": "uniform",
+      "retention": 0.5,
+      "exact_match_rate": 0.0078125,
+      "bleu": 0.06271193976514355,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0019",
+      "method": "uniform",
+      "retention": 0.8,
+      "exact_match_rate": 0.015625,
+      "bleu": 0.09126141079572422,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0019",
+      "method": "recent",
+      "retention": 0.2,
+      "exact_match_rate": 0.015625,
+      "bleu": 0.08954890448207889,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0019",
+      "method": "recent",
+      "retention": 0.5,
+      "exact_match_rate": 0.0546875,
+      "bleu": 0.1353001442997474,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0019",
+      "method": "recent",
+      "retention": 0.8,
+      "exact_match_rate": 0.0078125,
+      "bleu": 0.24638366658989036,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0020",
+      "method": "uniform",
+      "retention": 0.2,
+      "exact_match_rate": 0.0,
+      "bleu": 0.05991767083376082,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0020",
+      "method": "uniform",
+      "retention": 0.5,
+      "exact_match_rate": 0.0,
+      "bleu": 0.08256826866311946,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0020",
+      "method": "uniform",
+      "retention": 0.8,
+      "exact_match_rate": 0.015625,
+      "bleu": 0.42087419569429796,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0020",
+      "method": "recent",
+      "retention": 0.2,
+      "exact_match_rate": 0.0,
+      "bleu": 0.10531835722086354,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0020",
+      "method": "recent",
+      "retention": 0.5,
+      "exact_match_rate": 0.0,
+      "bleu": 0.1885567074273474,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0020",
+      "method": "recent",
+      "retention": 0.8,
+      "exact_match_rate": 0.0,
+      "bleu": 0.051521152705078475,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0021",
+      "method": "uniform",
+      "retention": 0.2,
+      "exact_match_rate": 0.0234375,
+      "bleu": 0.0,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0021",
+      "method": "uniform",
+      "retention": 0.5,
+      "exact_match_rate": 0.0234375,
+      "bleu": 0.3096983029681738,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0021",
+      "method": "uniform",
+      "retention": 0.8,
+      "exact_match_rate": 0.015625,
+      "bleu": 0.0673883648379524,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0021",
+      "method": "recent",
+      "retention": 0.2,
+      "exact_match_rate": 0.015625,
+      "bleu": 0.061235330055208884,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0021",
+      "method": "recent",
+      "retention": 0.5,
+      "exact_match_rate": 0.015625,
+      "bleu": 0.0444444780095467,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0021",
+      "method": "recent",
+      "retention": 0.8,
+      "exact_match_rate": 0.0,
+      "bleu": 0.07245461963021069,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0022",
+      "method": "uniform",
+      "retention": 0.2,
+      "exact_match_rate": 0.0,
+      "bleu": 0.06314297502505642,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0022",
+      "method": "uniform",
+      "retention": 0.5,
+      "exact_match_rate": 0.0078125,
+      "bleu": 0.039255664442248456,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0022",
+      "method": "uniform",
+      "retention": 0.8,
+      "exact_match_rate": 0.0078125,
+      "bleu": 0.08805136496961816,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0022",
+      "method": "recent",
+      "retention": 0.2,
+      "exact_match_rate": 0.0078125,
+      "bleu": 0.09790069326082551,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0022",
+      "method": "recent",
+      "retention": 0.5,
+      "exact_match_rate": 0.015625,
+      "bleu": 0.11066473385919377,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0022",
+      "method": "recent",
+      "retention": 0.8,
+      "exact_match_rate": 0.0234375,
+      "bleu": 0.1521697248879308,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0023",
+      "method": "uniform",
+      "retention": 0.2,
+      "exact_match_rate": 0.0,
+      "bleu": 0.060892261487565005,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0023",
+      "method": "uniform",
+      "retention": 0.5,
+      "exact_match_rate": 0.0,
+      "bleu": 0.04968297431933951,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0023",
+      "method": "uniform",
+      "retention": 0.8,
+      "exact_match_rate": 0.0078125,
+      "bleu": 0.08112220412837827,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0023",
+      "method": "recent",
+      "retention": 0.2,
+      "exact_match_rate": 0.0078125,
+      "bleu": 0.06719609935576615,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0023",
+      "method": "recent",
+      "retention": 0.5,
+      "exact_match_rate": 0.0234375,
+      "bleu": 0.07815992080506151,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0023",
+      "method": "recent",
+      "retention": 0.8,
+      "exact_match_rate": 0.0078125,
+      "bleu": 0.2838455580044293,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0024",
+      "method": "uniform",
+      "retention": 0.2,
+      "exact_match_rate": 0.0,
+      "bleu": 0.04372656881725546,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0024",
+      "method": "uniform",
+      "retention": 0.5,
+      "exact_match_rate": 0.0,
+      "bleu": 0.25468924311511076,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0024",
+      "method": "uniform",
+      "retention": 0.8,
+      "exact_match_rate": 0.0078125,
+      "bleu": 0.22631987754545962,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0024",
       "method": "recent",
       "retention": 0.2,
       "exact_match_rate": 0.0,
@@ -2048,605 +1346,1307 @@
       "comp_len": 128
     },
     {
-      "conversation_id": "synth_0037",
+      "conversation_id": "synth_0024",
       "method": "recent",
+      "retention": 0.5,
+      "exact_match_rate": 0.0390625,
+      "bleu": 0.09299936240537567,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0024",
+      "method": "recent",
+      "retention": 0.8,
+      "exact_match_rate": 0.0234375,
+      "bleu": 0.09258875916701946,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0025",
+      "method": "uniform",
+      "retention": 0.2,
+      "exact_match_rate": 0.015625,
+      "bleu": 0.04372656881725546,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0025",
+      "method": "uniform",
       "retention": 0.5,
       "exact_match_rate": 0.0078125,
-      "bleu": 0.24288229831876365,
+      "bleu": 0.05444676330205777,
       "full_len": 128,
       "comp_len": 128
     },
     {
-      "conversation_id": "synth_0037",
+      "conversation_id": "synth_0025",
+      "method": "uniform",
+      "retention": 0.8,
+      "exact_match_rate": 0.015625,
+      "bleu": 0.0564072837513005,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0025",
+      "method": "recent",
+      "retention": 0.2,
+      "exact_match_rate": 0.0078125,
+      "bleu": 0.03499526156514077,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0025",
+      "method": "recent",
+      "retention": 0.5,
+      "exact_match_rate": 0.0234375,
+      "bleu": 0.3575824896585184,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0025",
       "method": "recent",
       "retention": 0.8,
       "exact_match_rate": 0.0078125,
-      "bleu": 0.190059270094989,
+      "bleu": 0.1265488699901843,
       "full_len": 128,
       "comp_len": 128
     },
     {
-      "conversation_id": "synth_0038",
+      "conversation_id": "synth_0026",
       "method": "uniform",
       "retention": 0.2,
       "exact_match_rate": 0.0,
-      "bleu": 0.08805422549834764,
+      "bleu": 0.06227182878841899,
       "full_len": 128,
       "comp_len": 128
     },
     {
-      "conversation_id": "synth_0038",
-      "method": "uniform",
-      "retention": 0.5,
-      "exact_match_rate": 0.140625,
-      "bleu": 0.3281234660404209,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0038",
-      "method": "uniform",
-      "retention": 0.8,
-      "exact_match_rate": 0.0,
-      "bleu": 0.40924915183636695,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0038",
-      "method": "recent",
-      "retention": 0.2,
-      "exact_match_rate": 0.0,
-      "bleu": 0.09701462300639208,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0038",
-      "method": "recent",
-      "retention": 0.5,
-      "exact_match_rate": 0.1015625,
-      "bleu": 0.14894264914859962,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0038",
-      "method": "recent",
-      "retention": 0.8,
-      "exact_match_rate": 0.125,
-      "bleu": 0.20302464139185283,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0039",
-      "method": "uniform",
-      "retention": 0.2,
-      "exact_match_rate": 0.015625,
-      "bleu": 0.0,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0039",
+      "conversation_id": "synth_0026",
       "method": "uniform",
       "retention": 0.5,
       "exact_match_rate": 0.015625,
-      "bleu": 0.12247066011041778,
+      "bleu": 0.041616614044646665,
       "full_len": 128,
       "comp_len": 128
     },
     {
-      "conversation_id": "synth_0039",
+      "conversation_id": "synth_0026",
       "method": "uniform",
       "retention": 0.8,
-      "exact_match_rate": 0.015625,
-      "bleu": 0.1914302140487918,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0039",
-      "method": "recent",
-      "retention": 0.2,
       "exact_match_rate": 0.046875,
-      "bleu": 0.09030085044367454,
+      "bleu": 0.051521152705078475,
       "full_len": 128,
       "comp_len": 128
     },
     {
-      "conversation_id": "synth_0039",
+      "conversation_id": "synth_0026",
+      "method": "recent",
+      "retention": 0.2,
+      "exact_match_rate": 0.0078125,
+      "bleu": 0.07820283046756146,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0026",
       "method": "recent",
       "retention": 0.5,
-      "exact_match_rate": 0.03125,
-      "bleu": 0.0966532959735242,
+      "exact_match_rate": 0.0234375,
+      "bleu": 0.22605788226448395,
       "full_len": 128,
       "comp_len": 128
     },
     {
-      "conversation_id": "synth_0039",
+      "conversation_id": "synth_0026",
       "method": "recent",
       "retention": 0.8,
-      "exact_match_rate": 0.125,
-      "bleu": 0.21271220362326052,
+      "exact_match_rate": 0.015625,
+      "bleu": 0.1316700678350984,
       "full_len": 128,
       "comp_len": 128
     },
     {
-      "conversation_id": "synth_0040",
+      "conversation_id": "synth_0027",
+      "method": "uniform",
+      "retention": 0.2,
+      "exact_match_rate": 0.03125,
+      "bleu": 0.060805581892074724,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0027",
+      "method": "uniform",
+      "retention": 0.5,
+      "exact_match_rate": 0.015625,
+      "bleu": 0.039320070999136515,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0027",
+      "method": "uniform",
+      "retention": 0.8,
+      "exact_match_rate": 0.0,
+      "bleu": 0.08347601110927175,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0027",
+      "method": "recent",
+      "retention": 0.2,
+      "exact_match_rate": 0.0078125,
+      "bleu": 0.06660917764903398,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0027",
+      "method": "recent",
+      "retention": 0.5,
+      "exact_match_rate": 0.0,
+      "bleu": 0.18116660779525756,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0027",
+      "method": "recent",
+      "retention": 0.8,
+      "exact_match_rate": 0.0,
+      "bleu": 0.070780172726469,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0028",
+      "method": "uniform",
+      "retention": 0.2,
+      "exact_match_rate": 0.015625,
+      "bleu": 0.06182218328741597,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0028",
+      "method": "uniform",
+      "retention": 0.5,
+      "exact_match_rate": 0.015625,
+      "bleu": 0.17532521545605925,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0028",
+      "method": "uniform",
+      "retention": 0.8,
+      "exact_match_rate": 0.0,
+      "bleu": 0.32701079247386156,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0028",
+      "method": "recent",
+      "retention": 0.2,
+      "exact_match_rate": 0.015625,
+      "bleu": 0.03610345395176679,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0028",
+      "method": "recent",
+      "retention": 0.5,
+      "exact_match_rate": 0.0625,
+      "bleu": 0.1652881084241247,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0028",
+      "method": "recent",
+      "retention": 0.8,
+      "exact_match_rate": 0.0,
+      "bleu": 0.3454546365558632,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0029",
+      "method": "uniform",
+      "retention": 0.2,
+      "exact_match_rate": 0.0234375,
+      "bleu": 0.061362506918910265,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0029",
+      "method": "uniform",
+      "retention": 0.5,
+      "exact_match_rate": 0.0,
+      "bleu": 0.05163501230041284,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0029",
+      "method": "uniform",
+      "retention": 0.8,
+      "exact_match_rate": 0.0078125,
+      "bleu": 0.09833074551390698,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0029",
+      "method": "recent",
+      "retention": 0.2,
+      "exact_match_rate": 0.0,
+      "bleu": 0.06458599652946248,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0029",
+      "method": "recent",
+      "retention": 0.5,
+      "exact_match_rate": 0.0,
+      "bleu": 0.2840295321113084,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0029",
+      "method": "recent",
+      "retention": 0.8,
+      "exact_match_rate": 0.0,
+      "bleu": 0.15699036518985324,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0030",
+      "method": "uniform",
+      "retention": 0.2,
+      "exact_match_rate": 0.0078125,
+      "bleu": 0.07579052477076975,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0030",
+      "method": "uniform",
+      "retention": 0.5,
+      "exact_match_rate": 0.015625,
+      "bleu": 0.10101251464744151,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0030",
+      "method": "uniform",
+      "retention": 0.8,
+      "exact_match_rate": 0.0,
+      "bleu": 0.13380913854849688,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0030",
+      "method": "recent",
+      "retention": 0.2,
+      "exact_match_rate": 0.0078125,
+      "bleu": 0.16873616272786673,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0030",
+      "method": "recent",
+      "retention": 0.5,
+      "exact_match_rate": 0.015625,
+      "bleu": 0.20371651441109154,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0030",
+      "method": "recent",
+      "retention": 0.8,
+      "exact_match_rate": 0.0,
+      "bleu": 0.1276784242150956,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0031",
+      "method": "uniform",
+      "retention": 0.2,
+      "exact_match_rate": 0.0234375,
+      "bleu": 0.0667080779624266,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0031",
+      "method": "uniform",
+      "retention": 0.5,
+      "exact_match_rate": 0.046875,
+      "bleu": 0.06413550959324382,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0031",
+      "method": "uniform",
+      "retention": 0.8,
+      "exact_match_rate": 0.0078125,
+      "bleu": 0.25838135416484115,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0031",
+      "method": "recent",
+      "retention": 0.2,
+      "exact_match_rate": 0.0,
+      "bleu": 0.09419960240978269,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0031",
+      "method": "recent",
+      "retention": 0.5,
+      "exact_match_rate": 0.015625,
+      "bleu": 0.09195237259978839,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0031",
+      "method": "recent",
+      "retention": 0.8,
+      "exact_match_rate": 0.0078125,
+      "bleu": 0.0697155059334902,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0032",
+      "method": "uniform",
+      "retention": 0.2,
+      "exact_match_rate": 0.015625,
+      "bleu": 0.04240665548563763,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0032",
+      "method": "uniform",
+      "retention": 0.5,
+      "exact_match_rate": 0.0078125,
+      "bleu": 0.05827140989462473,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0032",
+      "method": "uniform",
+      "retention": 0.8,
+      "exact_match_rate": 0.015625,
+      "bleu": 0.1926197507483263,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0032",
+      "method": "recent",
+      "retention": 0.2,
+      "exact_match_rate": 0.0,
+      "bleu": 0.04903338398844082,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0032",
+      "method": "recent",
+      "retention": 0.5,
+      "exact_match_rate": 0.0078125,
+      "bleu": 0.07524640829394075,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0032",
+      "method": "recent",
+      "retention": 0.8,
+      "exact_match_rate": 0.0,
+      "bleu": 0.07921210798471143,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0033",
       "method": "uniform",
       "retention": 0.2,
       "exact_match_rate": 0.0,
+      "bleu": 0.059458497759172134,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0033",
+      "method": "uniform",
+      "retention": 0.5,
+      "exact_match_rate": 0.015625,
       "bleu": 0.07694796677546319,
       "full_len": 128,
       "comp_len": 128
     },
     {
-      "conversation_id": "synth_0040",
+      "conversation_id": "synth_0033",
+      "method": "uniform",
+      "retention": 0.8,
+      "exact_match_rate": 0.0234375,
+      "bleu": 0.052734245342116084,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0033",
+      "method": "recent",
+      "retention": 0.2,
+      "exact_match_rate": 0.0,
+      "bleu": 0.04709980120489134,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0033",
+      "method": "recent",
+      "retention": 0.5,
+      "exact_match_rate": 0.0078125,
+      "bleu": 0.17288911960740805,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0033",
+      "method": "recent",
+      "retention": 0.8,
+      "exact_match_rate": 0.0,
+      "bleu": 0.08525163725198505,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0034",
+      "method": "uniform",
+      "retention": 0.2,
+      "exact_match_rate": 0.0234375,
+      "bleu": 0.06580164444261788,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0034",
+      "method": "uniform",
+      "retention": 0.5,
+      "exact_match_rate": 0.0,
+      "bleu": 0.19885792552014117,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0034",
+      "method": "uniform",
+      "retention": 0.8,
+      "exact_match_rate": 0.0,
+      "bleu": 0.606660031752889,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0034",
+      "method": "recent",
+      "retention": 0.2,
+      "exact_match_rate": 0.0,
+      "bleu": 0.04471996211668263,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0034",
+      "method": "recent",
+      "retention": 0.5,
+      "exact_match_rate": 0.015625,
+      "bleu": 0.051204084401585206,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0034",
+      "method": "recent",
+      "retention": 0.8,
+      "exact_match_rate": 0.015625,
+      "bleu": 0.19982753294710195,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0035",
+      "method": "uniform",
+      "retention": 0.2,
+      "exact_match_rate": 0.015625,
+      "bleu": 0.07864014199827307,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0035",
       "method": "uniform",
       "retention": 0.5,
       "exact_match_rate": 0.015625,
-      "bleu": 0.0843094856012859,
+      "bleu": 0.35903586187743464,
       "full_len": 128,
       "comp_len": 128
     },
     {
-      "conversation_id": "synth_0040",
+      "conversation_id": "synth_0035",
       "method": "uniform",
       "retention": 0.8,
-      "exact_match_rate": 0.0625,
-      "bleu": 0.27429154131828465,
+      "exact_match_rate": 0.0,
+      "bleu": 0.7365595361790734,
       "full_len": 128,
       "comp_len": 128
     },
     {
-      "conversation_id": "synth_0040",
+      "conversation_id": "synth_0035",
+      "method": "recent",
+      "retention": 0.2,
+      "exact_match_rate": 0.015625,
+      "bleu": 0.07053103062557636,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0035",
+      "method": "recent",
+      "retention": 0.5,
+      "exact_match_rate": 0.0,
+      "bleu": 0.0490995114265923,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0035",
+      "method": "recent",
+      "retention": 0.8,
+      "exact_match_rate": 0.0,
+      "bleu": 0.07154424439586864,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0036",
+      "method": "uniform",
+      "retention": 0.2,
+      "exact_match_rate": 0.015625,
+      "bleu": 0.04293448431561416,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0036",
+      "method": "uniform",
+      "retention": 0.5,
+      "exact_match_rate": 0.0,
+      "bleu": 0.04315485674292402,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0036",
+      "method": "uniform",
+      "retention": 0.8,
+      "exact_match_rate": 0.0078125,
+      "bleu": 0.3865952039761831,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0036",
+      "method": "recent",
+      "retention": 0.2,
+      "exact_match_rate": 0.015625,
+      "bleu": 0.044936739976401,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0036",
+      "method": "recent",
+      "retention": 0.5,
+      "exact_match_rate": 0.0234375,
+      "bleu": 0.17929329531184213,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0036",
+      "method": "recent",
+      "retention": 0.8,
+      "exact_match_rate": 0.0234375,
+      "bleu": 0.176500443806155,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0037",
+      "method": "uniform",
+      "retention": 0.2,
+      "exact_match_rate": 0.0078125,
+      "bleu": 0.05578781576698645,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0037",
+      "method": "uniform",
+      "retention": 0.5,
+      "exact_match_rate": 0.0,
+      "bleu": 0.04869866555929684,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0037",
+      "method": "uniform",
+      "retention": 0.8,
+      "exact_match_rate": 0.0078125,
+      "bleu": 0.10009828021688276,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0037",
       "method": "recent",
       "retention": 0.2,
       "exact_match_rate": 0.0078125,
-      "bleu": 0.3047956636927902,
+      "bleu": 0.07386826826967888,
       "full_len": 128,
       "comp_len": 128
     },
     {
-      "conversation_id": "synth_0040",
+      "conversation_id": "synth_0037",
       "method": "recent",
       "retention": 0.5,
+      "exact_match_rate": 0.0,
+      "bleu": 0.17468852814141736,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0037",
+      "method": "recent",
+      "retention": 0.8,
       "exact_match_rate": 0.03125,
-      "bleu": 0.31920889516075646,
+      "bleu": 0.09202262275832937,
       "full_len": 128,
       "comp_len": 128
     },
     {
-      "conversation_id": "synth_0040",
-      "method": "recent",
-      "retention": 0.8,
-      "exact_match_rate": 0.0,
-      "bleu": 0.6771375301386674,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0041",
+      "conversation_id": "synth_0038",
       "method": "uniform",
       "retention": 0.2,
-      "exact_match_rate": 0.0078125,
-      "bleu": 0.07701859371237894,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0041",
-      "method": "uniform",
-      "retention": 0.5,
-      "exact_match_rate": 0.0,
-      "bleu": 0.1648321368850237,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0041",
-      "method": "uniform",
-      "retention": 0.8,
-      "exact_match_rate": 0.0,
-      "bleu": 0.2065040220501124,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0041",
-      "method": "recent",
-      "retention": 0.2,
-      "exact_match_rate": 0.0625,
-      "bleu": 0.044807051062952755,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0041",
-      "method": "recent",
-      "retention": 0.5,
       "exact_match_rate": 0.0390625,
-      "bleu": 0.07602715678058092,
+      "bleu": 0.06496323574454045,
       "full_len": 128,
       "comp_len": 128
     },
     {
-      "conversation_id": "synth_0041",
-      "method": "recent",
-      "retention": 0.8,
-      "exact_match_rate": 0.09375,
-      "bleu": 0.19455047234069203,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0042",
-      "method": "uniform",
-      "retention": 0.2,
-      "exact_match_rate": 0.0,
-      "bleu": 0.07400596787113184,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0042",
+      "conversation_id": "synth_0038",
       "method": "uniform",
       "retention": 0.5,
-      "exact_match_rate": 0.0390625,
-      "bleu": 0.09839640881962076,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0042",
-      "method": "uniform",
-      "retention": 0.8,
-      "exact_match_rate": 0.0,
-      "bleu": 0.08018421754351819,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0042",
-      "method": "recent",
-      "retention": 0.2,
       "exact_match_rate": 0.03125,
-      "bleu": 0.2638702195872848,
+      "bleu": 0.30032209681981026,
       "full_len": 128,
       "comp_len": 128
     },
     {
-      "conversation_id": "synth_0042",
-      "method": "recent",
-      "retention": 0.5,
-      "exact_match_rate": 0.125,
-      "bleu": 0.33064884702221237,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0042",
-      "method": "recent",
+      "conversation_id": "synth_0038",
+      "method": "uniform",
       "retention": 0.8,
       "exact_match_rate": 0.015625,
-      "bleu": 0.3846217343344766,
+      "bleu": 0.3502693300003283,
       "full_len": 128,
       "comp_len": 128
     },
     {
-      "conversation_id": "synth_0043",
-      "method": "uniform",
+      "conversation_id": "synth_0038",
+      "method": "recent",
       "retention": 0.2,
-      "exact_match_rate": 0.0,
-      "bleu": 0.04775869970465151,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0043",
-      "method": "uniform",
-      "retention": 0.5,
-      "exact_match_rate": 0.0,
-      "bleu": 0.10355257176797171,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0043",
-      "method": "uniform",
-      "retention": 0.8,
       "exact_match_rate": 0.0078125,
-      "bleu": 0.16923152245561288,
+      "bleu": 0.0791767217315289,
       "full_len": 128,
       "comp_len": 128
     },
     {
-      "conversation_id": "synth_0043",
-      "method": "recent",
-      "retention": 0.2,
-      "exact_match_rate": 0.015625,
-      "bleu": 0.05754740089596871,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0043",
+      "conversation_id": "synth_0038",
       "method": "recent",
       "retention": 0.5,
-      "exact_match_rate": 0.03125,
-      "bleu": 0.12795897616840496,
+      "exact_match_rate": 0.0234375,
+      "bleu": 0.08616354917906241,
       "full_len": 128,
       "comp_len": 128
     },
     {
-      "conversation_id": "synth_0043",
+      "conversation_id": "synth_0038",
       "method": "recent",
       "retention": 0.8,
-      "exact_match_rate": 0.03125,
-      "bleu": 0.2802549685547464,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0044",
-      "method": "uniform",
-      "retention": 0.2,
       "exact_match_rate": 0.015625,
-      "bleu": 0.09897550514106072,
+      "bleu": 0.07276072961248,
       "full_len": 128,
       "comp_len": 128
     },
     {
-      "conversation_id": "synth_0044",
-      "method": "uniform",
-      "retention": 0.5,
-      "exact_match_rate": 0.0,
-      "bleu": 0.32074965388322646,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0044",
-      "method": "uniform",
-      "retention": 0.8,
-      "exact_match_rate": 0.0390625,
-      "bleu": 0.3366418519261316,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0044",
-      "method": "recent",
-      "retention": 0.2,
-      "exact_match_rate": 0.015625,
-      "bleu": 0.07630559253312802,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0044",
-      "method": "recent",
-      "retention": 0.5,
-      "exact_match_rate": 0.1328125,
-      "bleu": 0.1917046666732335,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0044",
-      "method": "recent",
-      "retention": 0.8,
-      "exact_match_rate": 0.0078125,
-      "bleu": 0.19305955426419993,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0045",
+      "conversation_id": "synth_0039",
       "method": "uniform",
       "retention": 0.2,
       "exact_match_rate": 0.0078125,
-      "bleu": 0.0,
+      "bleu": 0.07263874975423446,
       "full_len": 128,
       "comp_len": 128
     },
     {
-      "conversation_id": "synth_0045",
+      "conversation_id": "synth_0039",
       "method": "uniform",
       "retention": 0.5,
-      "exact_match_rate": 0.0,
-      "bleu": 0.05233012172995106,
+      "exact_match_rate": 0.0078125,
+      "bleu": 0.06271193976514355,
       "full_len": 128,
       "comp_len": 128
     },
     {
-      "conversation_id": "synth_0045",
+      "conversation_id": "synth_0039",
       "method": "uniform",
       "retention": 0.8,
-      "exact_match_rate": 0.0,
-      "bleu": 0.06627628778179204,
+      "exact_match_rate": 0.015625,
+      "bleu": 0.09126141079572422,
       "full_len": 128,
       "comp_len": 128
     },
     {
-      "conversation_id": "synth_0045",
+      "conversation_id": "synth_0039",
       "method": "recent",
-      "retention": 0.2,
-      "exact_match_rate": 0.03125,
-      "bleu": 0.08629148353161857,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0045",
-      "method": "recent",
-      "retention": 0.5,
-      "exact_match_rate": 0.125,
-      "bleu": 0.1522561113688688,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0045",
-      "method": "recent",
-      "retention": 0.8,
-      "exact_match_rate": 0.296875,
-      "bleu": 0.6487646220011021,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0046",
-      "method": "uniform",
       "retention": 0.2,
       "exact_match_rate": 0.015625,
-      "bleu": 0.07937661999847195,
+      "bleu": 0.08954890448207889,
       "full_len": 128,
       "comp_len": 128
     },
     {
-      "conversation_id": "synth_0046",
-      "method": "uniform",
-      "retention": 0.5,
-      "exact_match_rate": 0.0,
-      "bleu": 0.07651352651621972,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0046",
-      "method": "uniform",
-      "retention": 0.8,
-      "exact_match_rate": 0.0078125,
-      "bleu": 0.0,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0046",
-      "method": "recent",
-      "retention": 0.2,
-      "exact_match_rate": 0.046875,
-      "bleu": 0.1926265818415456,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0046",
+      "conversation_id": "synth_0039",
       "method": "recent",
       "retention": 0.5,
-      "exact_match_rate": 0.2109375,
-      "bleu": 0.6062871876854016,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0046",
-      "method": "recent",
-      "retention": 0.8,
-      "exact_match_rate": 0.2109375,
-      "bleu": 0.3977049236207496,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0047",
-      "method": "uniform",
-      "retention": 0.2,
-      "exact_match_rate": 0.03125,
-      "bleu": 0.08276186499465613,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0047",
-      "method": "uniform",
-      "retention": 0.5,
-      "exact_match_rate": 0.0,
-      "bleu": 0.09334702963532447,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0047",
-      "method": "uniform",
-      "retention": 0.8,
-      "exact_match_rate": 0.0,
-      "bleu": 0.09583847082510573,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0047",
-      "method": "recent",
-      "retention": 0.2,
       "exact_match_rate": 0.0546875,
-      "bleu": 0.06832584124675549,
+      "bleu": 0.1353001442997474,
       "full_len": 128,
       "comp_len": 128
     },
     {
-      "conversation_id": "synth_0047",
-      "method": "recent",
-      "retention": 0.5,
-      "exact_match_rate": 0.1171875,
-      "bleu": 0.14052467220288825,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0047",
+      "conversation_id": "synth_0039",
       "method": "recent",
       "retention": 0.8,
-      "exact_match_rate": 0.09375,
-      "bleu": 0.3077918671018527,
+      "exact_match_rate": 0.0078125,
+      "bleu": 0.24638366658989036,
       "full_len": 128,
       "comp_len": 128
     },
     {
-      "conversation_id": "synth_0048",
+      "conversation_id": "synth_0040",
       "method": "uniform",
       "retention": 0.2,
       "exact_match_rate": 0.0,
+      "bleu": 0.05991767083376082,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0040",
+      "method": "uniform",
+      "retention": 0.5,
+      "exact_match_rate": 0.0,
+      "bleu": 0.08256826866311946,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0040",
+      "method": "uniform",
+      "retention": 0.8,
+      "exact_match_rate": 0.015625,
+      "bleu": 0.42087419569429796,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0040",
+      "method": "recent",
+      "retention": 0.2,
+      "exact_match_rate": 0.0,
+      "bleu": 0.10531835722086354,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0040",
+      "method": "recent",
+      "retention": 0.5,
+      "exact_match_rate": 0.0,
+      "bleu": 0.1885567074273474,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0040",
+      "method": "recent",
+      "retention": 0.8,
+      "exact_match_rate": 0.0,
+      "bleu": 0.051521152705078475,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0041",
+      "method": "uniform",
+      "retention": 0.2,
+      "exact_match_rate": 0.0234375,
       "bleu": 0.0,
       "full_len": 128,
       "comp_len": 128
     },
     {
-      "conversation_id": "synth_0048",
+      "conversation_id": "synth_0041",
       "method": "uniform",
       "retention": 0.5,
-      "exact_match_rate": 0.0078125,
-      "bleu": 0.2777254445300911,
+      "exact_match_rate": 0.0234375,
+      "bleu": 0.3096983029681738,
       "full_len": 128,
       "comp_len": 128
     },
     {
-      "conversation_id": "synth_0048",
+      "conversation_id": "synth_0041",
       "method": "uniform",
       "retention": 0.8,
-      "exact_match_rate": 0.0078125,
-      "bleu": 0.48041440384128525,
+      "exact_match_rate": 0.015625,
+      "bleu": 0.0673883648379524,
       "full_len": 128,
       "comp_len": 128
     },
     {
-      "conversation_id": "synth_0048",
+      "conversation_id": "synth_0041",
       "method": "recent",
       "retention": 0.2,
       "exact_match_rate": 0.015625,
-      "bleu": 0.06959415559371822,
+      "bleu": 0.061235330055208884,
       "full_len": 128,
       "comp_len": 128
     },
     {
-      "conversation_id": "synth_0048",
+      "conversation_id": "synth_0041",
+      "method": "recent",
+      "retention": 0.5,
+      "exact_match_rate": 0.015625,
+      "bleu": 0.0444444780095467,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0041",
+      "method": "recent",
+      "retention": 0.8,
+      "exact_match_rate": 0.0,
+      "bleu": 0.07245461963021069,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0042",
+      "method": "uniform",
+      "retention": 0.2,
+      "exact_match_rate": 0.0,
+      "bleu": 0.06314297502505642,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0042",
+      "method": "uniform",
+      "retention": 0.5,
+      "exact_match_rate": 0.0078125,
+      "bleu": 0.039255664442248456,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0042",
+      "method": "uniform",
+      "retention": 0.8,
+      "exact_match_rate": 0.0078125,
+      "bleu": 0.08805136496961816,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0042",
+      "method": "recent",
+      "retention": 0.2,
+      "exact_match_rate": 0.0078125,
+      "bleu": 0.09790069326082551,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0042",
+      "method": "recent",
+      "retention": 0.5,
+      "exact_match_rate": 0.015625,
+      "bleu": 0.11066473385919377,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0042",
+      "method": "recent",
+      "retention": 0.8,
+      "exact_match_rate": 0.0234375,
+      "bleu": 0.1521697248879308,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0043",
+      "method": "uniform",
+      "retention": 0.2,
+      "exact_match_rate": 0.0,
+      "bleu": 0.060892261487565005,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0043",
+      "method": "uniform",
+      "retention": 0.5,
+      "exact_match_rate": 0.0,
+      "bleu": 0.04968297431933951,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0043",
+      "method": "uniform",
+      "retention": 0.8,
+      "exact_match_rate": 0.0078125,
+      "bleu": 0.08112220412837827,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0043",
+      "method": "recent",
+      "retention": 0.2,
+      "exact_match_rate": 0.0078125,
+      "bleu": 0.06719609935576615,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0043",
+      "method": "recent",
+      "retention": 0.5,
+      "exact_match_rate": 0.0234375,
+      "bleu": 0.07815992080506151,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0043",
+      "method": "recent",
+      "retention": 0.8,
+      "exact_match_rate": 0.0078125,
+      "bleu": 0.2838455580044293,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0044",
+      "method": "uniform",
+      "retention": 0.2,
+      "exact_match_rate": 0.0,
+      "bleu": 0.04372656881725546,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0044",
+      "method": "uniform",
+      "retention": 0.5,
+      "exact_match_rate": 0.0,
+      "bleu": 0.25468924311511076,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0044",
+      "method": "uniform",
+      "retention": 0.8,
+      "exact_match_rate": 0.0078125,
+      "bleu": 0.22631987754545962,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0044",
+      "method": "recent",
+      "retention": 0.2,
+      "exact_match_rate": 0.0,
+      "bleu": 0.08232434201388165,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0044",
       "method": "recent",
       "retention": 0.5,
       "exact_match_rate": 0.0390625,
-      "bleu": 0.14136788527026034,
+      "bleu": 0.09299936240537567,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0044",
+      "method": "recent",
+      "retention": 0.8,
+      "exact_match_rate": 0.0234375,
+      "bleu": 0.09258875916701946,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0045",
+      "method": "uniform",
+      "retention": 0.2,
+      "exact_match_rate": 0.015625,
+      "bleu": 0.04372656881725546,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0045",
+      "method": "uniform",
+      "retention": 0.5,
+      "exact_match_rate": 0.0078125,
+      "bleu": 0.05444676330205777,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0045",
+      "method": "uniform",
+      "retention": 0.8,
+      "exact_match_rate": 0.015625,
+      "bleu": 0.0564072837513005,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0045",
+      "method": "recent",
+      "retention": 0.2,
+      "exact_match_rate": 0.0078125,
+      "bleu": 0.03499526156514077,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0045",
+      "method": "recent",
+      "retention": 0.5,
+      "exact_match_rate": 0.0234375,
+      "bleu": 0.3575824896585184,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0045",
+      "method": "recent",
+      "retention": 0.8,
+      "exact_match_rate": 0.0078125,
+      "bleu": 0.1265488699901843,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0046",
+      "method": "uniform",
+      "retention": 0.2,
+      "exact_match_rate": 0.0,
+      "bleu": 0.06227182878841899,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0046",
+      "method": "uniform",
+      "retention": 0.5,
+      "exact_match_rate": 0.015625,
+      "bleu": 0.041616614044646665,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0046",
+      "method": "uniform",
+      "retention": 0.8,
+      "exact_match_rate": 0.046875,
+      "bleu": 0.051521152705078475,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0046",
+      "method": "recent",
+      "retention": 0.2,
+      "exact_match_rate": 0.0078125,
+      "bleu": 0.07820283046756146,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0046",
+      "method": "recent",
+      "retention": 0.5,
+      "exact_match_rate": 0.0234375,
+      "bleu": 0.22605788226448395,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0046",
+      "method": "recent",
+      "retention": 0.8,
+      "exact_match_rate": 0.015625,
+      "bleu": 0.1316700678350984,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0047",
+      "method": "uniform",
+      "retention": 0.2,
+      "exact_match_rate": 0.03125,
+      "bleu": 0.060805581892074724,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0047",
+      "method": "uniform",
+      "retention": 0.5,
+      "exact_match_rate": 0.015625,
+      "bleu": 0.039320070999136515,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0047",
+      "method": "uniform",
+      "retention": 0.8,
+      "exact_match_rate": 0.0,
+      "bleu": 0.08347601110927175,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0047",
+      "method": "recent",
+      "retention": 0.2,
+      "exact_match_rate": 0.0078125,
+      "bleu": 0.06660917764903398,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0047",
+      "method": "recent",
+      "retention": 0.5,
+      "exact_match_rate": 0.0,
+      "bleu": 0.18116660779525756,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0047",
+      "method": "recent",
+      "retention": 0.8,
+      "exact_match_rate": 0.0,
+      "bleu": 0.070780172726469,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0048",
+      "method": "uniform",
+      "retention": 0.2,
+      "exact_match_rate": 0.015625,
+      "bleu": 0.06182218328741597,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0048",
+      "method": "uniform",
+      "retention": 0.5,
+      "exact_match_rate": 0.015625,
+      "bleu": 0.17532521545605925,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0048",
+      "method": "uniform",
+      "retention": 0.8,
+      "exact_match_rate": 0.0,
+      "bleu": 0.32701079247386156,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0048",
+      "method": "recent",
+      "retention": 0.2,
+      "exact_match_rate": 0.015625,
+      "bleu": 0.03610345395176679,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0048",
+      "method": "recent",
+      "retention": 0.5,
+      "exact_match_rate": 0.0625,
+      "bleu": 0.1652881084241247,
       "full_len": 128,
       "comp_len": 128
     },
@@ -2654,8 +2654,8 @@
       "conversation_id": "synth_0048",
       "method": "recent",
       "retention": 0.8,
-      "exact_match_rate": 0.125,
-      "bleu": 0.41845935793826033,
+      "exact_match_rate": 0.0,
+      "bleu": 0.3454546365558632,
       "full_len": 128,
       "comp_len": 128
     },
@@ -2663,8 +2663,8 @@
       "conversation_id": "synth_0049",
       "method": "uniform",
       "retention": 0.2,
-      "exact_match_rate": 0.015625,
-      "bleu": 0.07513615685017791,
+      "exact_match_rate": 0.0234375,
+      "bleu": 0.061362506918910265,
       "full_len": 128,
       "comp_len": 128
     },
@@ -2673,7 +2673,7 @@
       "method": "uniform",
       "retention": 0.5,
       "exact_match_rate": 0.0,
-      "bleu": 0.1568652958154068,
+      "bleu": 0.05163501230041284,
       "full_len": 128,
       "comp_len": 128
     },
@@ -2681,17 +2681,17 @@
       "conversation_id": "synth_0049",
       "method": "uniform",
       "retention": 0.8,
-      "exact_match_rate": 0.03125,
-      "bleu": 0.31759503291840635,
-      "full_len": 128,
-      "comp_len": 128
-    },
-    {
-      "conversation_id": "synth_0049",
-      "method": "recent",
-      "retention": 0.2,
       "exact_match_rate": 0.0078125,
-      "bleu": 0.11305048892487693,
+      "bleu": 0.09833074551390698,
+      "full_len": 128,
+      "comp_len": 128
+    },
+    {
+      "conversation_id": "synth_0049",
+      "method": "recent",
+      "retention": 0.2,
+      "exact_match_rate": 0.0,
+      "bleu": 0.06458599652946248,
       "full_len": 128,
       "comp_len": 128
     },
@@ -2699,8 +2699,8 @@
       "conversation_id": "synth_0049",
       "method": "recent",
       "retention": 0.5,
-      "exact_match_rate": 0.1328125,
-      "bleu": 0.2512328822337212,
+      "exact_match_rate": 0.0,
+      "bleu": 0.2840295321113084,
       "full_len": 128,
       "comp_len": 128
     },
@@ -2709,10 +2709,10 @@
       "method": "recent",
       "retention": 0.8,
       "exact_match_rate": 0.0,
-      "bleu": 0.19768864918837498,
+      "bleu": 0.15699036518985324,
       "full_len": 128,
       "comp_len": 128
     }
   ],
-  "timing_s": 1462.1116571426392
+  "timing_s": 1413.043823480606
 }

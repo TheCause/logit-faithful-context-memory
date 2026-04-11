@@ -18,6 +18,7 @@ from transformers import AutoTokenizer
 MODELS = {
     "mistral-7b": "mistralai/Mistral-7B-Instruct-v0.3",
     "qwen-7b": "Qwen/Qwen2.5-7B-Instruct",
+    "qwen-14b": "Qwen/Qwen2.5-14B-Instruct",
 }
 
 FUNCTION_WORDS = {
@@ -36,10 +37,11 @@ def categorize_token(tokenizer, token_id):
     """Classify a token into semantic category."""
     if token_id == tokenizer.eos_token_id:
         return "eos"
-    text = tokenizer.decode([token_id]).strip()
-    if not text or text.isspace():
+    raw = tokenizer.decode([token_id])
+    text = raw.strip()
+    if not raw or raw.isspace():
         return "whitespace"
-    if all(c in string.punctuation for c in text):
+    if text and all(c in string.punctuation for c in text):
         return "punctuation"
     if any(c.isdigit() for c in text):
         return "number"

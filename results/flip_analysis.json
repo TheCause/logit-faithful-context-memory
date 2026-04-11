@@ -1,113 +1,113 @@
 {
-  "total_flips": 9565,
+  "total_flips": 3343,
   "category_distribution": {
-    "whitespace": 280,
-    "number": 145,
-    "content_word": 6075,
-    "punctuation": 825,
-    "function_word": 2240
+    "content_word": 2100,
+    "punctuation": 336,
+    "function_word": 796,
+    "whitespace": 86,
+    "number": 25
   },
-  "semantic_significance_ratio": 0.6502875065342394,
+  "semantic_significance_ratio": 0.6356565958719713,
   "top_20_pairs": [
     [
-      "For",
+      "Here",
       "",
-      140
+      48
     ],
     [
-      "Key",
-      "1",
-      95
-    ],
-    [
-      ",",
-      ":",
-      90
-    ],
-    [
-      "in",
-      "and",
-      80
-    ],
-    [
-      ",",
-      ".",
-      80
-    ],
-    [
-      "ll",
-      "d",
-      75
+      "Prom",
+      "",
+      36
     ],
     [
       "directions",
       "areas",
-      70
-    ],
-    [
-      ".",
-      "in",
-      70
-    ],
-    [
-      "challenges",
-      "research",
-      70
-    ],
-    [
-      "also",
-      "be",
-      65
-    ],
-    [
-      "advances",
-      "research",
-      65
+      36
     ],
     [
       ":",
       "and",
-      65
+      33
     ],
     [
-      ",",
-      "and",
-      60
+      "advances",
+      "advance",
+      32
     ],
     [
-      "and",
-      ",",
-      55
-    ],
-    [
-      "research",
-      "solutions",
-      55
-    ],
-    [
-      ".",
-      ",",
-      50
+      "ll",
+      "m",
+      28
     ],
     [
       "some",
       "the",
-      50
+      28
     ],
     [
-      "directions",
+      "I",
+      "",
+      27
+    ],
+    [
+      "For",
+      "",
+      27
+    ],
+    [
+      ",",
+      ".",
+      25
+    ],
+    [
+      ":",
+      ",",
+      24
+    ],
+    [
+      "are",
+      "'",
+      24
+    ],
+    [
       "and",
-      50
+      ",",
+      24
     ],
     [
-      "has",
-      "is",
-      50
+      "in",
+      "and",
+      23
     ],
     [
-      "promising",
-      "specific",
-      50
+      ":",
+      "in",
+      22
+    ],
+    [
+      "also",
+      "be",
+      21
+    ],
+    [
+      ".",
+      ",",
+      19
+    ],
+    [
+      "For",
+      "This",
+      19
+    ],
+    [
+      "example",
+      "instance",
+      19
+    ],
+    [
+      "ising",
+      "inent",
+      18
     ]
   ]
 }

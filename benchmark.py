@@ -26,6 +26,7 @@ MODELS = {
     "mistral-7b": "mistralai/Mistral-7B-Instruct-v0.3",
     "llama-3-8b": "meta-llama/Meta-Llama-3-8B-Instruct",
     "qwen-7b": "Qwen/Qwen2.5-7B-Instruct",
+    "qwen-14b": "Qwen/Qwen2.5-14B-Instruct",
 }
 
 T_DEFAULT = 128
@@ -260,7 +261,7 @@ def compress_kv_recent(past_key_values, retention, **kwargs):
 
 COMPRESSION_METHODS = {
     "uniform": compress_kv_uniform,
-    "h2o": compress_kv_h2o,
+    "h2o_approx": compress_kv_h2o,
     "recent": compress_kv_recent,
 }
 
@@ -296,7 +297,8 @@ def clone_kv(past_key_values):
 
 
 def run_benchmark(model_name, methods, retentions, max_conversations=20, T=T_DEFAULT,
-                   dataset="synthetic", include_steps=False, tag=None):
+                   dataset="synthetic", include_steps=False, tag=None,
+                   load_in_4bit=False):
     """Run LFCM benchmark. See PSEUDOCODE.md for detailed algorithm."""
 
     print(f"=== LFCM Benchmark ===")
@@ -304,6 +306,8 @@ def run_benchmark(model_name, methods, retentions, max_conversations=20, T=T_DEF
     print(f"Methods: {methods}")
     print(f"Retentions: {retentions}")
     print(f"T: {T}, Conversations: {max_conversations}")
+    if load_in_4bit:
+        print(f"Quantization: 4-bit (bitsandbytes)")
     print()
 
     model_id = MODELS[model_name]
@@ -311,11 +315,21 @@ def run_benchmark(model_name, methods, retentions, max_conversations=20, T=T_DEF
     tokenizer = AutoTokenizer.from_pretrained(model_id)
     # Use SDPA for memory efficiency on long contexts
     # Eager is needed for output_attentions (H2O) but causes OOM on >512 tokens
-    model = AutoModelForCausalLM.from_pretrained(
-        model_id, dtype=torch.bfloat16, device_map="auto",
+    load_kwargs = dict(
+        device_map="auto",
         attn_implementation="sdpa",
     )
-    model.eval()
+    if load_in_4bit:
+        from transformers import BitsAndBytesConfig
+        load_kwargs["quantization_config"] = BitsAndBytesConfig(
+            load_in_4bit=True,
+            bnb_4bit_compute_dtype=torch.float16,
+            bnb_4bit_quant_type="nf4",
+        )
+    else:
+        load_kwargs["dtype"] = torch.bfloat16
+    model = AutoModelForCausalLM.from_pretrained(model_id, **load_kwargs)
+    model.eval()  # noqa: B010 — PyTorch eval mode, not builtin eval()
 
     if tokenizer.pad_token_id is None:
         tokenizer.pad_token_id = tokenizer.eos_token_id
@@ -349,30 +363,39 @@ def run_benchmark(model_name, methods, retentions, max_conversations=20, T=T_DEF
         input_ids = inputs["input_ids"]
         N = input_ids.shape[1]
 
-        with torch.no_grad():
-            # Phase 0: Encode context + generate reference
-            # SDPA does not support output_attentions
-            # H2O falls back to uniform when attention_scores=None
-            outputs = model(input_ids, use_cache=True)
-            kv_full = outputs.past_key_values
-            attn_scores = None
+        if N < 2:
+            print(f"  Skipping {conv['id']} (context too short: {N})")
+            continue
 
-            # First token: re-forward last context token with KV-cache
-            # (matches exactly what Phase 1 does for compressed cache)
-            kv_gen = clone_kv(kv_full)
-            inp_0 = input_ids[:, -1:]
-            pos_0 = torch.tensor([[N + 0]], device=model.device)
-            out_0 = model(inp_0, past_key_values=kv_gen, use_cache=True,
-                          position_ids=pos_0)
+        # Log context length and GPU memory
+        if torch.cuda.is_available():
+            gpu_mem = torch.cuda.memory_allocated() / 1024**3
+            print(f"  Context: {N} tokens, GPU mem: {gpu_mem:.1f} GB")
+        else:
+            print(f"  Context: {N} tokens")
+
+        with torch.no_grad():
+            # Phase 0: Encode context prefix (all but last token) + generate reference
+            # The last context token is used as the first input for generation,
+            # so the KV-cache covers positions 0..N-2 and the first forward pass
+            # produces logits for position N-1 (the true "next token after context").
+            prefix = input_ids[:, :-1]       # tokens 0..N-2
+            last_ctx = input_ids[:, -1:]     # token N-1
+
+            outputs = model(prefix, use_cache=True)
+            kv_ctx = outputs.past_key_values  # cache for positions 0..N-2
+
+            # First generation step: forward last context token with prefix cache
+            kv_gen = clone_kv(kv_ctx)
+            out_0 = model(last_ctx, past_key_values=kv_gen, use_cache=True)
             kv_gen = out_0.past_key_values
             logits_ref = [out_0.logits[0, -1, :].float()]
             x_ref = [logits_ref[0].argmax().item()]
 
+            # Autoregressive generation for steps 1..T-1
             for t in range(1, T):
                 inp = torch.tensor([[x_ref[t-1]]], device=model.device)
-                pos = torch.tensor([[N + t]], device=model.device)
-                out = model(inp, past_key_values=kv_gen, use_cache=True,
-                            position_ids=pos)
+                out = model(inp, past_key_values=kv_gen, use_cache=True)
                 kv_gen = out.past_key_values
                 logits_t = out.logits[0, -1, :].float()
                 logits_ref.append(logits_t)
@@ -381,24 +404,32 @@ def run_benchmark(model_name, methods, retentions, max_conversations=20, T=T_DEF
                     break
 
             T_actual = len(x_ref)
+            print(f"  Generated {T_actual} tokens (ref)")
 
             # Phase 1: Evaluate each (method, retention)
             for method_name in methods:
                 compress_fn = COMPRESSION_METHODS[method_name]
                 for r in retentions:
-                    kv_comp = compress_fn(kv_full, r, attention_scores=attn_scores)
+                    # Compress the context cache (prefix only, not including last_ctx)
+                    kv_comp = compress_fn(kv_ctx, r, attention_scores=None)
                     kv_comp_gen = clone_kv(kv_comp)
 
-                    steps = []
-                    for t in range(T_actual):
-                        if t == 0:
-                            inp = input_ids[:, -1:]
-                        else:
-                            inp = torch.tensor([[x_ref[t-1]]], device=model.device)
+                    # First step: forward last context token with compressed cache
+                    out_comp_0 = model(last_ctx, past_key_values=kv_comp_gen, use_cache=True)
+                    kv_comp_gen = out_comp_0.past_key_values
 
-                        pos = torch.tensor([[N + t]], device=model.device)
-                        out_comp = model(inp, past_key_values=kv_comp_gen, use_cache=True,
-                                         position_ids=pos)
+                    step_0 = compute_flip(
+                        logits_ref[0],
+                        out_comp_0.logits[0, -1, :].float(),
+                        eos_id,
+                    )
+                    step_0.t = 0
+                    steps = [step_0]
+
+                    # Teacher-forced steps 1..T_actual-1: same prefix tokens as reference
+                    for t in range(1, T_actual):
+                        inp = torch.tensor([[x_ref[t-1]]], device=model.device)
+                        out_comp = model(inp, past_key_values=kv_comp_gen, use_cache=True)
                         kv_comp_gen = out_comp.past_key_values
 
                         step = compute_flip(
@@ -425,7 +456,7 @@ def run_benchmark(model_name, methods, retentions, max_conversations=20, T=T_DEF
                     else:
                         print(f"  {method_name} r={r}: Phi=0 (transparent) KL={result.kl_mean:.4f}")
 
-        del kv_full, kv_gen, logits_ref, x_ref, attn_scores
+        del kv_ctx, kv_gen, logits_ref, x_ref
         torch.cuda.empty_cache()
 
     total_time = time.time() - t0
@@ -469,7 +500,7 @@ def run_benchmark(model_name, methods, retentions, max_conversations=20, T=T_DEF
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="LFCM Benchmark")
     parser.add_argument("--model", default="mistral-7b", choices=list(MODELS.keys()))
-    parser.add_argument("--methods", default="uniform,h2o,recent")
+    parser.add_argument("--methods", default="uniform,h2o_approx,recent")
     parser.add_argument("--retention", default="0.2,0.5,0.8")
     parser.add_argument("--conversations", type=int, default=20)
     parser.add_argument("--T", type=int, default=T_DEFAULT)
@@ -479,6 +510,8 @@ if __name__ == "__main__":
                         help="Include per-step token IDs in output JSON")
     parser.add_argument("--tag", default=None,
                         help="Tag for output filename")
+    parser.add_argument("--load-in-4bit", action="store_true",
+                        help="Load model in 4-bit quantization (bitsandbytes NF4)")
     args = parser.parse_args()
 
     run_benchmark(
@@ -490,4 +523,5 @@ if __name__ == "__main__":
         dataset=args.dataset,
         include_steps=args.include_steps,
         tag=args.tag,
+        load_in_4bit=args.load_in_4bit,
     )
